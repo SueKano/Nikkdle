@@ -1,0 +1,592 @@
+:root {
+  /* palette — deep slate with a Nikke-ish cyan/magenta accent */
+  --bg: #0c0d12;
+  --bg-soft: #14161e;
+  --surface: #1b1e29;
+  --surface-2: #232735;
+  --border: #2c3142;
+  --text: #eceef5;
+  --text-dim: #9aa0b4;
+  --text-faint: #6b7186;
+
+  --accent: #36e2d0;
+  --accent-2: #ff5d8f;
+  --accent-ink: #04211e;
+
+  --match: #2fbf71;
+  --match-ink: #06210f;
+  --close: #e8b13a;
+  --close-ink: #2b1e02;
+  --miss: #353a4d;
+  --miss-ink: #c6cadb;
+  --wrong: #b23a48;
+  --wrong-ink: #ffe1e5;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --maxw: 760px;
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background:
+    radial-gradient(1200px 600px at 50% -10%, rgba(54, 226, 208, 0.08), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(255, 93, 143, 0.06), transparent 55%), var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+input {
+  font-family: inherit;
+}
+
+.app {
+  position: relative;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 16px 64px;
+}
+
+/* ---- header ---- */
+.masthead {
+  text-align: center;
+  padding: 28px 0 12px;
+}
+.logo {
+  font-size: clamp(2rem, 7vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0;
+  background: linear-gradient(100deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.tagline {
+  color: var(--text-dim);
+  margin: 2px 0 0;
+  font-size: 0.95rem;
+}
+
+/* ---- mode tabs ---- */
+.tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 18px 0 8px;
+}
+.tab {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+.tab:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+.tab.active {
+  background: linear-gradient(100deg, var(--accent), var(--accent-2));
+  color: var(--accent-ink);
+  border-color: transparent;
+}
+
+.mode-intro {
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.92rem;
+  max-width: 52ch;
+  margin: 8px auto 18px;
+}
+
+/* ---- generic card / segmented control ---- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.segmented {
+  display: inline-flex;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+.segmented button {
+  border: 0;
+  background: transparent;
+  color: var(--text-dim);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.segmented button.on {
+  background: var(--surface-2);
+  color: var(--text);
+}
+/* The non-active option once the board is locked: still clickable (so tapping it
+   surfaces the explanatory notice) but visibly not selectable. */
+.segmented button.locked {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.difficulty-notice {
+  max-width: 42ch;
+  margin: 8px auto 0;
+  font-size: 0.82rem;
+  color: var(--close);
+  background: rgba(232, 177, 58, 0.1);
+  border: 1px solid rgba(232, 177, 58, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  animation: slidein 0.3s ease both;
+}
+
+/* ---- autocomplete input ---- */
+.guess-input {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  margin: 0 auto;
+  max-width: 460px;
+}
+.guess-input input {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 12px 14px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.guess-input input:focus {
+  border-color: var(--accent);
+}
+.guess-input .submit {
+  background: linear-gradient(100deg, var(--accent), var(--accent-2));
+  color: var(--accent-ink);
+  border: 0;
+  border-radius: var(--radius-sm);
+  padding: 0 18px;
+  font-weight: 700;
+}
+.guess-input .submit:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.suggestions {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 64px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  z-index: 30;
+  overflow: hidden;
+  max-height: 320px;
+  overflow-y: auto;
+}
+.suggestions li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.suggestions li.active,
+.suggestions li:hover {
+  background: rgba(54, 226, 208, 0.12);
+}
+.suggestions img {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: var(--bg-soft);
+}
+
+/* ---- mode A guess table ---- */
+.guess-table {
+  overflow-x: auto;
+  margin-top: 18px;
+  padding-bottom: 6px;
+}
+.guess-grid {
+  display: grid;
+  grid-template-columns: var(--cols);
+  gap: 6px;
+  align-items: stretch;
+  /* No min-width: the single grid resolves every row against the same track
+     sizes, so columns stay aligned while values wrap to fit. When enough
+     attributes are active that the 76px minimums exceed the width, the grid
+     grows past .guess-table and it scrolls horizontally. */
+}
+.guess-grid .head {
+  background: transparent;
+  color: var(--text-faint);
+  font-size: 0.72rem;
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  min-height: 0;
+  padding: 2px 4px 6px;
+  /* headers align to the bottom of their (possibly two-line) box, sitting right
+     above the column they label */
+  align-items: flex-end;
+}
+.cell {
+  min-width: 76px;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 4px;
+  word-break: break-word;
+  background: var(--miss);
+  color: var(--miss-ink);
+}
+.cell.name {
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface-2);
+  color: var(--text);
+}
+.cell.name img {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+.cell.match {
+  background: var(--match);
+  color: var(--match-ink);
+}
+.cell.miss {
+  background: var(--wrong);
+  color: var(--wrong-ink);
+}
+.cell.close {
+  background: var(--close);
+  color: var(--close-ink);
+}
+.cell.unknown {
+  background: var(--bg-soft);
+  color: var(--text-faint);
+  border: 1px dashed var(--border);
+}
+.cell .arrow {
+  display: block;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+.flip {
+  animation: flip 0.4s ease both;
+}
+@keyframes flip {
+  0% {
+    transform: rotateX(-90deg);
+    opacity: 0;
+  }
+  100% {
+    transform: rotateX(0);
+    opacity: 1;
+  }
+}
+
+/* ---- mode B clues ---- */
+.clues {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0;
+}
+.clue {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  animation: slidein 0.35s ease both;
+}
+.clue .label {
+  color: var(--text-faint);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.clue .val {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+@keyframes slidein {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+/* ---- mode C blur ---- */
+.blur-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 14px 0 18px;
+}
+.blur-frame {
+  width: min(320px, 78vw);
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  position: relative;
+}
+.blur-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.5s ease;
+}
+
+.result-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.result-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(2px);
+  animation: fadein 0.2s ease both;
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+}
+.banner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 360px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  text-align: center;
+  margin: 20px 0;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: slidein 0.35s ease both;
+}
+.result-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--text-dim);
+  cursor: pointer;
+  line-height: 1;
+}
+.result-close:hover {
+  color: var(--text);
+}
+.banner .answer {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0 4px;
+}
+.banner .answer img {
+  width: 96px;
+  height: 96px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.banner h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+.banner .verdict.win {
+  color: var(--match);
+}
+.banner .verdict.lose {
+  color: var(--accent-2);
+}
+.banner .msg {
+  color: var(--text-dim);
+  margin: 6px 0 0;
+}
+
+.btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: all 0.15s;
+}
+.btn:hover {
+  border-color: var(--accent);
+}
+.btn.primary {
+  background: linear-gradient(100deg, var(--accent), var(--accent-2));
+  color: var(--accent-ink);
+  border-color: transparent;
+}
+.btn-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin: 14px 0;
+  color: var(--text-dim);
+}
+.stats .stat {
+  text-align: center;
+}
+.stats .num {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.stats .lbl {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.next-timer {
+  text-align: center;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+/* ---- language selector + footer ---- */
+.lang {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+.footer {
+  text-align: center;
+  color: var(--text-faint);
+  font-size: 0.78rem;
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  line-height: 1.6;
+}
+
+.center {
+  text-align: center;
+}
+.muted {
+  color: var(--text-dim);
+}
+.spinner {
+  margin: 80px auto;
+  width: 38px;
+  height: 38px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 520px) {
+  .cell {
+    min-width: 64px;
+    min-height: 64px;
+    font-size: 0.74rem;
+  }
+  .stats {
+    gap: 16px;
+  }
+}
+
+/* visible keyboard focus for interactive elements */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

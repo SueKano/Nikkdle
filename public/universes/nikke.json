@@ -1,0 +1,5951 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "id": "nikke",
+    "title": "Nikkdle",
+    "universe": "Nikke: Goddess of Victory"
+  },
+  "imageBaseUrl": "https://cdn.nikkdle.org/",
+  "copyright": {
+    "en": "Nikkdle is an unofficial fan game. All characters and images are property of Shift Up / Level Infinite.",
+    "es": "Nikkdle es un fan game no oficial. Todos los personajes e imágenes son propiedad de Shift Up / Level Infinite."
+  },
+  "attributes": [
+    {
+      "key": "rarity",
+      "kind": "categorical",
+      "hint": 4
+    },
+    {
+      "key": "manufacturer",
+      "kind": "categorical",
+      "hint": 1
+    },
+    {
+      "key": "squad",
+      "kind": "categorical",
+      "hint": 6,
+      "freeText": true
+    },
+    {
+      "key": "code",
+      "kind": "categorical",
+      "hint": 2
+    },
+    {
+      "key": "burst",
+      "kind": "categorical",
+      "hint": 3
+    },
+    {
+      "key": "year",
+      "kind": "numeric",
+      "hint": 5,
+      "directional": true
+    },
+    {
+      "key": "bust",
+      "kind": "categorical",
+      "hint": 7,
+      "manual": true
+    }
+  ],
+  "bonusHint": {
+    "key": "honorific"
+  },
+  "values": {
+    "rarity": [
+      "R",
+      "SR",
+      "SSR"
+    ],
+    "manufacturer": [
+      "elysion",
+      "missilis",
+      "pilgrim",
+      "tetra"
+    ],
+    "code": [
+      "fire",
+      "water",
+      "wind",
+      "electric",
+      "iron"
+    ],
+    "burst": [
+      "I",
+      "II",
+      "III",
+      "All"
+    ],
+    "bust": [
+      "small",
+      "medium",
+      "large"
+    ]
+  },
+  "characters": [
+    {
+      "id": "rapi",
+      "type": "character",
+      "name": {
+        "en": "Rapi",
+        "kr": "라피",
+        "jp": "ラピ"
+      },
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "rapi.webp"
+    },
+    {
+      "id": "neon",
+      "type": "character",
+      "name": {
+        "en": "Neon",
+        "kr": "네온",
+        "jp": "ネオン"
+      },
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Master",
+      "image": "neon.webp"
+    },
+    {
+      "id": "marian",
+      "type": "character",
+      "name": {
+        "en": "Marian",
+        "kr": "마리안",
+        "jp": "マリアン"
+      },
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Silver Gun",
+      "code": "water",
+      "burst": "I",
+      "year": null,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "marian.webp"
+    },
+    {
+      "id": "snow-white",
+      "type": "character",
+      "name": {
+        "en": "Snow White",
+        "kr": "스노우 화이트",
+        "jp": "スノーホワイト"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Pioneer",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "snow-white.webp"
+    },
+    {
+      "id": "delta",
+      "type": "character",
+      "name": {
+        "en": "Delta",
+        "kr": "델타",
+        "jp": "デルタ"
+      },
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "The Scouts",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "delta.webp"
+    },
+    {
+      "id": "mica",
+      "type": "character",
+      "name": {
+        "en": "Mica",
+        "kr": "미카",
+        "jp": "ミカ"
+      },
+      "rarity": "SR",
+      "manufacturer": "tetra",
+      "squad": "The Carronades",
+      "code": "wind",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Old-Timer",
+      "image": "mica.webp"
+    },
+    {
+      "id": "diesel",
+      "type": "character",
+      "name": {
+        "en": "Diesel",
+        "kr": "디젤",
+        "jp": "ディーゼル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "diesel.webp"
+    },
+    {
+      "id": "miranda",
+      "type": "character",
+      "name": {
+        "en": "Miranda",
+        "kr": "미란다",
+        "jp": "ミランダ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "A.C.P.U.",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "miranda.webp"
+    },
+    {
+      "id": "emma",
+      "type": "character",
+      "name": {
+        "en": "Emma",
+        "kr": "엠마",
+        "jp": "エマ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "emma.webp"
+    },
+    {
+      "id": "privaty",
+      "type": "character",
+      "name": {
+        "en": "Privaty",
+        "kr": "프리바티",
+        "jp": "プリバティ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Triangle",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "privaty.webp"
+    },
+    {
+      "id": "signal",
+      "type": "character",
+      "name": {
+        "en": "Signal",
+        "kr": "시그널",
+        "jp": "シグナル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "The Scouts",
+      "code": "fire",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "signal.webp"
+    },
+    {
+      "id": "eunhwa",
+      "type": "character",
+      "name": {
+        "en": "Eunhwa",
+        "kr": "은화",
+        "jp": "ウンファ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Weakling",
+      "image": "eunhwa.webp"
+    },
+    {
+      "id": "guillotine",
+      "type": "character",
+      "name": {
+        "en": "Guillotine",
+        "kr": "길로틴",
+        "jp": "ギロチン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Extrinsic",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Partner",
+      "image": "guillotine.webp"
+    },
+    {
+      "id": "belorta",
+      "type": "character",
+      "name": {
+        "en": "Belorta",
+        "kr": "벨로타",
+        "jp": null
+      },
+      "rarity": "SR",
+      "manufacturer": "tetra",
+      "squad": "The Carronades",
+      "code": "electric",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Old-Timer",
+      "image": "belorta.webp"
+    },
+    {
+      "id": "soldier-eg",
+      "type": "character",
+      "name": {
+        "en": "Soldier EG",
+        "kr": "솔져 E.G",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "elysion",
+      "squad": "Replace",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "soldier-eg.webp"
+    },
+    {
+      "id": "soldier-fa",
+      "type": "character",
+      "name": {
+        "en": "Soldier FA",
+        "kr": "솔져 F.A",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "elysion",
+      "squad": "Replace",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "soldier-fa.webp"
+    },
+    {
+      "id": "soldier-ow",
+      "type": "character",
+      "name": {
+        "en": "Soldier OW",
+        "kr": "솔져 O.W",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "elysion",
+      "squad": "Replace",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "soldier-ow.webp"
+    },
+    {
+      "id": "scarlet",
+      "type": "character",
+      "name": {
+        "en": "Scarlet",
+        "kr": "{{hover|홍련|Hongryeon}}",
+        "jp": "{{hover|紅蓮|Guren}}"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Pioneer",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "My lord",
+      "image": "scarlet.webp"
+    },
+    {
+      "id": "noah",
+      "type": "character",
+      "name": {
+        "en": "Noah",
+        "kr": "노아",
+        "jp": "ノア"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Imposter",
+      "image": "noah.webp"
+    },
+    {
+      "id": "epinel",
+      "type": "character",
+      "name": {
+        "en": "Epinel",
+        "kr": "에피넬",
+        "jp": "エピネル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Nepenthe",
+      "code": "wind",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Coach",
+      "image": "epinel.webp"
+    },
+    {
+      "id": "exia",
+      "type": "character",
+      "name": {
+        "en": "Exia",
+        "kr": "엑시아",
+        "jp": "エクシア"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Protocol",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Noob",
+      "image": "exia.webp"
+    },
+    {
+      "id": "alice",
+      "type": "character",
+      "name": {
+        "en": "Alice",
+        "kr": "앨리스",
+        "jp": "アリス"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Unlimited",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Rabbity",
+      "image": "alice.webp"
+    },
+    {
+      "id": "sugar",
+      "type": "character",
+      "name": {
+        "en": "Sugar",
+        "kr": "슈가",
+        "jp": "シュガー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Partner",
+      "image": "sugar.webp"
+    },
+    {
+      "id": "frima",
+      "type": "character",
+      "name": {
+        "en": "Frima",
+        "kr": "프림",
+        "jp": "プリム"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "iron",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Hey",
+      "image": "frima.webp"
+    },
+    {
+      "id": "mary",
+      "type": "character",
+      "name": {
+        "en": "Mary",
+        "kr": "메어리",
+        "jp": "メアリー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Seraphim",
+      "code": "water",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "mary.webp"
+    },
+    {
+      "id": "ludmilla",
+      "type": "character",
+      "name": {
+        "en": "Ludmilla",
+        "kr": "루드밀라",
+        "jp": "ルドミラ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Unlimited",
+      "code": "water",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Servant",
+      "image": "ludmilla.webp"
+    },
+    {
+      "id": "anis",
+      "type": "character",
+      "name": {
+        "en": "Anis",
+        "kr": "아니스",
+        "jp": "アニス"
+      },
+      "rarity": "SR",
+      "manufacturer": "tetra",
+      "squad": "Counters",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "anis.webp"
+    },
+    {
+      "id": "idoll-sun",
+      "type": "character",
+      "name": {
+        "en": "iDoll Sun",
+        "kr": "iDoll 썬",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "tetra",
+      "squad": "Replace",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "idoll-sun.webp"
+    },
+    {
+      "id": "idoll-ocean",
+      "type": "character",
+      "name": {
+        "en": "iDoll Ocean",
+        "kr": "iDoll 오션",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "tetra",
+      "squad": "Replace",
+      "code": "water",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "idoll-ocean.webp"
+    },
+    {
+      "id": "idoll-flower",
+      "type": "character",
+      "name": {
+        "en": "iDoll Flower",
+        "kr": "iDoll 플라워",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "tetra",
+      "squad": "Replace",
+      "code": "wind",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "idoll-flower.webp"
+    },
+    {
+      "id": "maxwell",
+      "type": "character",
+      "name": {
+        "en": "Maxwell",
+        "kr": "맥스웰",
+        "jp": "マクスウェル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Matis",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Cutie",
+      "image": "maxwell.webp"
+    },
+    {
+      "id": "yuni",
+      "type": "character",
+      "name": {
+        "en": "Yuni",
+        "kr": "{{hover|유니|Uni}}",
+        "jp": "ユニ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Wardress",
+      "code": "fire",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "yuni.webp"
+    },
+    {
+      "id": "julia",
+      "type": "character",
+      "name": {
+        "en": "Julia",
+        "kr": "율리아",
+        "jp": "ジュリア"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Master Hand",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Conductor",
+      "image": "julia.webp"
+    },
+    {
+      "id": "drake",
+      "type": "character",
+      "name": {
+        "en": "Drake",
+        "kr": "드레이크",
+        "jp": "ドレイク"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Matis",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Moron",
+      "image": "drake.webp"
+    },
+    {
+      "id": "mihara",
+      "type": "character",
+      "name": {
+        "en": "Mihara",
+        "kr": "미하라",
+        "jp": "ミハラ"
+      },
+      "rarity": "SR",
+      "manufacturer": "missilis",
+      "squad": "Wardress",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "mihara.webp"
+    },
+    {
+      "id": "n102",
+      "type": "character",
+      "name": {
+        "en": "N102",
+        "kr": "N102",
+        "jp": "N102"
+      },
+      "rarity": "SR",
+      "manufacturer": "missilis",
+      "squad": "Recall & Release",
+      "code": "water",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "n102.webp"
+    },
+    {
+      "id": "ether",
+      "type": "character",
+      "name": {
+        "en": "Ether",
+        "kr": "에테르",
+        "jp": "エーテル"
+      },
+      "rarity": "SR",
+      "manufacturer": "missilis",
+      "squad": "M.M.R.",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "No.7",
+      "image": "ether.webp"
+    },
+    {
+      "id": "product-08",
+      "type": "character",
+      "name": {
+        "en": "Product 08",
+        "kr": "프로덕트 08",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "missilis",
+      "squad": "Replace",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "product-08.webp"
+    },
+    {
+      "id": "product-12",
+      "type": "character",
+      "name": {
+        "en": "Product 12",
+        "kr": "프로덕트 12",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "missilis",
+      "squad": "Replace",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "product-12.webp"
+    },
+    {
+      "id": "product-23",
+      "type": "character",
+      "name": {
+        "en": "Product 23",
+        "kr": "프로덕트 23",
+        "jp": null
+      },
+      "rarity": "R",
+      "manufacturer": "missilis",
+      "squad": "Replace",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "product-23.webp"
+    },
+    {
+      "id": "centi",
+      "type": "character",
+      "name": {
+        "en": "Centi",
+        "kr": "센티",
+        "jp": "センチ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Mighty Tools",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Boss",
+      "image": "centi.webp"
+    },
+    {
+      "id": "soline",
+      "type": "character",
+      "name": {
+        "en": "Soline",
+        "kr": "솔린",
+        "jp": "ソリン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "soline.webp"
+    },
+    {
+      "id": "helm",
+      "type": "character",
+      "name": {
+        "en": "Helm",
+        "kr": "헬름",
+        "jp": "ヘルム"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Subordinate",
+      "image": "helm.webp"
+    },
+    {
+      "id": "volume",
+      "type": "character",
+      "name": {
+        "en": "Volume",
+        "kr": "볼륨",
+        "jp": "ボリューム"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Prima Donna",
+      "code": "wind",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Manager",
+      "image": "volume.webp"
+    },
+    {
+      "id": "poli",
+      "type": "character",
+      "name": {
+        "en": "Poli",
+        "kr": "폴리",
+        "jp": "ポリ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "A.C.P.U.",
+      "code": "water",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "poli.webp"
+    },
+    {
+      "id": "vesti",
+      "type": "character",
+      "name": {
+        "en": "Vesti",
+        "kr": "베스티",
+        "jp": "ベスティー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "vesti.webp"
+    },
+    {
+      "id": "laplace",
+      "type": "character",
+      "name": {
+        "en": "Laplace",
+        "kr": "라플라스",
+        "jp": "ラプラス"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Matis",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Birdie",
+      "image": "laplace.webp"
+    },
+    {
+      "id": "dolla",
+      "type": "character",
+      "name": {
+        "en": "Dolla",
+        "kr": "도라",
+        "jp": "ドラー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Talentum",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Client",
+      "image": "dolla.webp"
+    },
+    {
+      "id": "brid",
+      "type": "character",
+      "name": {
+        "en": "Brid",
+        "kr": "브리드",
+        "jp": "ブリッド"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "brid.webp"
+    },
+    {
+      "id": "crow",
+      "type": "character",
+      "name": {
+        "en": "Crow",
+        "kr": "크로우",
+        "jp": "クロウ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Exotic",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "crow.webp"
+    },
+    {
+      "id": "harran",
+      "type": "character",
+      "name": {
+        "en": "Harran",
+        "kr": "하란",
+        "jp": "ハラン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Follower",
+      "image": "harran.webp"
+    },
+    {
+      "id": "novel",
+      "type": "character",
+      "name": {
+        "en": "Novel",
+        "kr": "노벨",
+        "jp": "ノベル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Protocol",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Watson",
+      "image": "novel.webp"
+    },
+    {
+      "id": "yulha",
+      "type": "character",
+      "name": {
+        "en": "Yulha",
+        "kr": "율하",
+        "jp": "ユルハ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Triangle",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Newbie",
+      "image": "yulha.webp"
+    },
+    {
+      "id": "neve",
+      "type": "character",
+      "name": {
+        "en": "Neve",
+        "kr": "네베",
+        "jp": "ネヴェ"
+      },
+      "rarity": "SR",
+      "manufacturer": "tetra",
+      "squad": "Unlimited",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Burly Bear",
+      "image": "neve.webp"
+    },
+    {
+      "id": "folkwang",
+      "type": "character",
+      "name": {
+        "en": "Folkwang",
+        "kr": "폴크방",
+        "jp": "フォルクヴァン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Nepenthe",
+      "code": "water",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Coach",
+      "image": "folkwang.webp"
+    },
+    {
+      "id": "syuen",
+      "type": "character",
+      "name": {
+        "en": "Syuen",
+        "kr": "슈엔",
+        "jp": "シュエン"
+      },
+      "rarity": "R",
+      "manufacturer": "missilis",
+      "squad": null,
+      "code": "water",
+      "burst": "I",
+      "year": null,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "syuen.webp"
+    },
+    {
+      "id": "admi",
+      "type": "character",
+      "name": {
+        "en": "Admi",
+        "kr": "애드미",
+        "jp": "アドミ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Triangle",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "admi.webp"
+    },
+    {
+      "id": "maiden",
+      "type": "character",
+      "name": {
+        "en": "Maiden",
+        "kr": "메이든",
+        "jp": "メイデン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Extrinsic",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "maiden.webp"
+    },
+    {
+      "id": "anne-miracle-fairy",
+      "type": "character",
+      "name": {
+        "en": "Anne: Miracle Fairy",
+        "kr": "앤 : 미라클 페어리",
+        "jp": "エヌ : ミラクルフェアリー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Recall & Release",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "anne-miracle-fairy.webp"
+    },
+    {
+      "id": "rupee",
+      "type": "character",
+      "name": {
+        "en": "Rupee",
+        "kr": "루피",
+        "jp": "ルピー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Talentum",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Sweetie",
+      "image": "rupee.webp"
+    },
+    {
+      "id": "rupee-winter-shopper",
+      "type": "character",
+      "name": {
+        "en": "Rupee: Winter Shopper",
+        "kr": "루피 : 윈터 쇼퍼",
+        "jp": "ルピー：ウィンターショッパー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Talentum",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Sweetie",
+      "image": "rupee-winter-shopper.webp"
+    },
+    {
+      "id": "rapunzel",
+      "type": "character",
+      "name": {
+        "en": "Rapunzel",
+        "kr": "라푼젤",
+        "jp": "ラプンツェル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Pioneer",
+      "code": "iron",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Believer",
+      "image": "rapunzel.webp"
+    },
+    {
+      "id": "milk",
+      "type": "character",
+      "name": {
+        "en": "Milk",
+        "kr": "밀크",
+        "jp": "ミルク"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "water",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Pal",
+      "image": "milk.webp"
+    },
+    {
+      "id": "modernia",
+      "type": "character",
+      "name": {
+        "en": "Modernia",
+        "kr": "모더니아",
+        "jp": "モダニア"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Heretic",
+      "code": "fire",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "modernia.webp"
+    },
+    {
+      "id": "shifty",
+      "type": "character",
+      "name": {
+        "en": "Shifty",
+        "kr": "시프티",
+        "jp": "シフティー"
+      },
+      "rarity": "R",
+      "manufacturer": null,
+      "squad": null,
+      "code": "water",
+      "burst": "I",
+      "year": null,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "shifty.webp"
+    },
+    {
+      "id": "isabel",
+      "type": "character",
+      "name": {
+        "en": "Isabel",
+        "kr": "이사벨",
+        "jp": "イサベル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Darling",
+      "image": "isabel.webp"
+    },
+    {
+      "id": "noise",
+      "type": "character",
+      "name": {
+        "en": "Noise",
+        "kr": "노이즈",
+        "jp": "ノイズ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Prima Donna",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Producer",
+      "image": "noise.webp"
+    },
+    {
+      "id": "mana",
+      "type": "character",
+      "name": {
+        "en": "Mana",
+        "kr": "마나",
+        "jp": "マナ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "M.M.R.",
+      "code": "wind",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "mana.webp"
+    },
+    {
+      "id": "jackal",
+      "type": "character",
+      "name": {
+        "en": "Jackal",
+        "kr": "자칼",
+        "jp": "ジャッカル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Exotic",
+      "code": "iron",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "jackal.webp"
+    },
+    {
+      "id": "viper",
+      "type": "character",
+      "name": {
+        "en": "Viper",
+        "kr": "바이퍼",
+        "jp": "バイパー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Exotic",
+      "code": "water",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Honey",
+      "image": "viper.webp"
+    },
+    {
+      "id": "yan",
+      "type": "character",
+      "name": {
+        "en": "Yan",
+        "kr": "얀",
+        "jp": "ヤン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Talentum",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Rookie",
+      "image": "yan.webp"
+    },
+    {
+      "id": "liter",
+      "type": "character",
+      "name": {
+        "en": "Liter",
+        "kr": "리타",
+        "jp": "リター"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Mighty Tools",
+      "code": "iron",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Greenhorn",
+      "image": "liter.webp"
+    },
+    {
+      "id": "aria",
+      "type": "character",
+      "name": {
+        "en": "Aria",
+        "kr": "아리아",
+        "jp": "アリア"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Prima Donna",
+      "code": "water",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Maestro",
+      "image": "aria.webp"
+    },
+    {
+      "id": "guilty",
+      "type": "character",
+      "name": {
+        "en": "Guilty",
+        "kr": "길티",
+        "jp": "ギルティ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Real Kindness",
+      "code": "wind",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Counselor",
+      "image": "guilty.webp"
+    },
+    {
+      "id": "sin",
+      "type": "character",
+      "name": {
+        "en": "Sin",
+        "kr": "신",
+        "jp": "シン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Real Kindness",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Instructor",
+      "image": "sin.webp"
+    },
+    {
+      "id": "quency",
+      "type": "character",
+      "name": {
+        "en": "Quency",
+        "kr": "퀀시",
+        "jp": "クエンシー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Real Kindness",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Instructor and Counselor",
+      "image": "quency.webp"
+    },
+    {
+      "id": "rumani",
+      "type": "character",
+      "name": {
+        "en": "Rumani",
+        "kr": "루마니",
+        "jp": "ルマニ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Nepenthe",
+      "code": "fire",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Gym Rat",
+      "image": "rumani.webp"
+    },
+    {
+      "id": "pepper",
+      "type": "character",
+      "name": {
+        "en": "Pepper",
+        "kr": "페퍼",
+        "jp": "ペッパー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Seraphim",
+      "code": "wind",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "pepper.webp"
+    },
+    {
+      "id": "cocoa",
+      "type": "character",
+      "name": {
+        "en": "Cocoa",
+        "kr": "코코아",
+        "jp": "ココア"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "fire",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Master",
+      "image": "cocoa.webp"
+    },
+    {
+      "id": "soda",
+      "type": "character",
+      "name": {
+        "en": "Soda",
+        "kr": "소다",
+        "jp": "ソーダ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "fire",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Master",
+      "image": "soda.webp"
+    },
+    {
+      "id": "biscuit",
+      "type": "character",
+      "name": {
+        "en": "Biscuit",
+        "kr": "비스킷",
+        "jp": "ビスケット"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Happy Zoo",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Trainer",
+      "image": "biscuit.webp"
+    },
+    {
+      "id": "nihilister",
+      "type": "character",
+      "name": {
+        "en": "Nihilister",
+        "kr": "니힐리스타",
+        "jp": "ニヒリスター"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Heretic",
+      "code": "fire",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Human",
+      "image": "nihilister.webp"
+    },
+    {
+      "id": "ade",
+      "type": "character",
+      "name": {
+        "en": "Ade",
+        "kr": "에이드",
+        "jp": "エード"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "wind",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Master",
+      "image": "ade.webp"
+    },
+    {
+      "id": "sakura",
+      "type": "character",
+      "name": {
+        "en": "Sakura",
+        "kr": "사쿠라",
+        "jp": "サクラ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "fire",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander-kun",
+      "image": "sakura.webp"
+    },
+    {
+      "id": "liberalio",
+      "type": "character",
+      "name": {
+        "en": "Liberalio",
+        "kr": "리버렐리오",
+        "jp": "リバーレリオ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Heretic",
+      "code": "wind",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Human",
+      "image": "liberalio.webp"
+    },
+    {
+      "id": "d",
+      "type": "character",
+      "name": {
+        "en": "D",
+        "kr": "D(디)",
+        "jp": "D"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Perilous Siege",
+      "code": "wind",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "d.webp"
+    },
+    {
+      "id": "moran",
+      "type": "character",
+      "name": {
+        "en": "Moran",
+        "kr": "목단",
+        "jp": "モラン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Cadet",
+      "image": "moran.webp"
+    },
+    {
+      "id": "rosanna",
+      "type": "character",
+      "name": {
+        "en": "Rosanna",
+        "kr": "로산나",
+        "jp": "ロザンナ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "electric",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Mister",
+      "image": "rosanna.webp"
+    },
+    {
+      "id": "k",
+      "type": "character",
+      "name": {
+        "en": "K",
+        "kr": "K",
+        "jp": "K"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Perilous Siege",
+      "code": "electric",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "k.webp"
+    },
+    {
+      "id": "dorothy",
+      "type": "character",
+      "name": {
+        "en": "Dorothy",
+        "kr": "도로시",
+        "jp": "ドロシー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Your grace",
+      "image": "dorothy.webp"
+    },
+    {
+      "id": "rei",
+      "type": "character",
+      "name": {
+        "en": "Rei",
+        "kr": "라이",
+        "jp": "ライ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "School Circle",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "rei.webp"
+    },
+    {
+      "id": "anchor",
+      "type": "character",
+      "name": {
+        "en": "Anchor",
+        "kr": "앵커",
+        "jp": "アンカー"
+      },
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "wind",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "anchor.webp"
+    },
+    {
+      "id": "mast",
+      "type": "character",
+      "name": {
+        "en": "Mast",
+        "kr": "마스트",
+        "jp": "マスト"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "mast.webp"
+    },
+    {
+      "id": "nero",
+      "type": "character",
+      "name": {
+        "en": "Nero",
+        "kr": "네로",
+        "jp": "ネロ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Happy Zoo",
+      "code": "fire",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Scoops",
+      "image": "nero.webp"
+    },
+    {
+      "id": "red-hood",
+      "type": "character",
+      "name": {
+        "en": "Red Hood",
+        "kr": "레드 후드",
+        "jp": "レッドフード"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "iron",
+      "burst": "All",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Handsome",
+      "image": "red-hood.webp"
+    },
+    {
+      "id": "blanc",
+      "type": "character",
+      "name": {
+        "en": "Blanc",
+        "kr": "블랑",
+        "jp": "ブラン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "wind",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Pit Boss",
+      "image": "blanc.webp"
+    },
+    {
+      "id": "noir",
+      "type": "character",
+      "name": {
+        "en": "Noir",
+        "kr": "누아르",
+        "jp": "ノワール"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "wind",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Pit Boss",
+      "image": "noir.webp"
+    },
+    {
+      "id": "mary-bay-goddess",
+      "type": "character",
+      "name": {
+        "en": "Mary: Bay Goddess",
+        "kr": "메어리 : 베이 갓데스",
+        "jp": "メアリー：ベイゴッデス"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Seraphim",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "mary-bay-goddess.webp"
+    },
+    {
+      "id": "rouge",
+      "type": "character",
+      "name": {
+        "en": "Rouge",
+        "kr": "루주",
+        "jp": "ルージュ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Highroller",
+      "image": "rouge.webp"
+    },
+    {
+      "id": "neon-blue-ocean",
+      "type": "character",
+      "name": {
+        "en": "Neon: Blue Ocean",
+        "kr": "네온 : 블루 오션",
+        "jp": "ネオン：ブルーオーシャン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "water",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Master",
+      "image": "neon-blue-ocean.webp"
+    },
+    {
+      "id": "leona",
+      "type": "character",
+      "name": {
+        "en": "Leona",
+        "kr": "레오나",
+        "jp": "レオナ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Happy Zoo",
+      "code": "water",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Zoo Keeper",
+      "image": "leona.webp"
+    },
+    {
+      "id": "chime",
+      "type": "character",
+      "name": {
+        "en": "Chime",
+        "kr": "차임",
+        "jp": "チャイム"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "White Knight",
+      "code": "iron",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Rapscallion",
+      "image": "chime.webp"
+    },
+    {
+      "id": "anis-sparkling-summer",
+      "type": "character",
+      "name": {
+        "en": "Anis: Sparkling Summer",
+        "kr": "아니스 : 스파클링 서머",
+        "jp": "アニス：スパークリングサマー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Counters",
+      "code": "electric",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "anis-sparkling-summer.webp"
+    },
+    {
+      "id": "helm-aquamarine",
+      "type": "character",
+      "name": {
+        "en": "Helm: Aquamarine",
+        "kr": "헬름 : 아쿠아마린",
+        "jp": "ヘルム：アクアマリン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "iron",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Subordinate",
+      "image": "helm-aquamarine.webp"
+    },
+    {
+      "id": "crown",
+      "type": "character",
+      "name": {
+        "en": "Crown",
+        "kr": "크라운",
+        "jp": "クラウン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "White Knight",
+      "code": "iron",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Advisor",
+      "image": "crown.webp"
+    },
+    {
+      "id": "eh",
+      "type": "character",
+      "name": {
+        "en": "E.H.",
+        "kr": "E.H.",
+        "jp": "E.H."
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Exotic",
+      "code": "wind",
+      "burst": "III",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "eh.webp"
+    },
+    {
+      "id": "marciana",
+      "type": "character",
+      "name": {
+        "en": "Marciana",
+        "kr": "마르차나",
+        "jp": "マルチャーナ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Academia",
+      "code": "iron",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "marciana.webp"
+    },
+    {
+      "id": "naga",
+      "type": "character",
+      "name": {
+        "en": "Naga",
+        "kr": "나가",
+        "jp": "ナガ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Dazzling Pearl",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "naga.webp"
+    },
+    {
+      "id": "tia",
+      "type": "character",
+      "name": {
+        "en": "Tia",
+        "kr": "티아",
+        "jp": "ティア"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Dazzling Pearl",
+      "code": "iron",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "tia.webp"
+    },
+    {
+      "id": "quiry",
+      "type": "character",
+      "name": {
+        "en": "Quiry",
+        "kr": "키리",
+        "jp": "キリ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "A.C.P.U.",
+      "code": "wind",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "quiry.webp"
+    },
+    {
+      "id": "ein",
+      "type": "character",
+      "name": {
+        "en": "Ein",
+        "kr": "아인",
+        "jp": "アイン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "School Circle",
+      "code": "electric",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "ein.webp"
+    },
+    {
+      "id": "zwei",
+      "type": "character",
+      "name": {
+        "en": "Zwei",
+        "kr": "츠바이",
+        "jp": "ツバイ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "School Circle",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "zwei.webp"
+    },
+    {
+      "id": "snow-white-innocent-days",
+      "type": "character",
+      "name": {
+        "en": "Snow White: Innocent Days",
+        "kr": "스노우 화이트: 이노센트 데이즈",
+        "jp": "スノーホワイト：イノセントデイズ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "iron",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "snow-white-innocent-days.webp"
+    },
+    {
+      "id": "cinderella",
+      "type": "character",
+      "name": {
+        "en": "Cinderella",
+        "kr": "신데렐라",
+        "jp": "シンデレラ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "electric",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Prince",
+      "image": "cinderella.webp"
+    },
+    {
+      "id": "tove",
+      "type": "character",
+      "name": {
+        "en": "Tove",
+        "kr": "토브",
+        "jp": "トーブ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Unlimited",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Survivalist",
+      "image": "tove.webp"
+    },
+    {
+      "id": "ludmilla-winter-owner",
+      "type": "character",
+      "name": {
+        "en": "Ludmilla: Winter Owner",
+        "kr": "루드밀라 : 윈터 오너",
+        "jp": "ルドミラ：ウィンターオーナー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Unlimited",
+      "code": "water",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Servant",
+      "image": "ludmilla-winter-owner.webp"
+    },
+    {
+      "id": "mica-snow-buddy",
+      "type": "character",
+      "name": {
+        "en": "Mica: Snow Buddy",
+        "kr": "미카 : 스노우 버디",
+        "jp": "ミカ：スノーバディ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "The Carronades",
+      "code": "iron",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Old-Timer",
+      "image": "mica-snow-buddy.webp"
+    },
+    {
+      "id": "scarlet-black-shadow",
+      "type": "character",
+      "name": {
+        "en": "Scarlet: Black Shadow",
+        "kr": "홍련 : 흑영",
+        "jp": "紅蓮：ブラックシャドウ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "wind",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "My lord",
+      "image": "scarlet-black-shadow.webp"
+    },
+    {
+      "id": "privaty-unkind-maid",
+      "type": "character",
+      "name": {
+        "en": "Privaty: Unkind Maid",
+        "kr": "프리바티 : 언카인드 메이드",
+        "jp": "プリバティ：アンカインド・メイド"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Maid For You",
+      "code": "electric",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Master",
+      "image": "privaty-unkind-maid.webp"
+    },
+    {
+      "id": "elegg",
+      "type": "character",
+      "name": {
+        "en": "Elegg",
+        "kr": "일레그",
+        "jp": "エレグ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Electric Shock",
+      "code": "electric",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Mr. Commander",
+      "image": "elegg.webp"
+    },
+    {
+      "id": "trony",
+      "type": "character",
+      "name": {
+        "en": "Trony",
+        "kr": "트로니",
+        "jp": "トロニー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Electric Shock",
+      "code": "fire",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "trony.webp"
+    },
+    {
+      "id": "flora",
+      "type": "character",
+      "name": {
+        "en": "Flora",
+        "kr": "플로라",
+        "jp": "フローラ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Botanic Garden",
+      "code": "electric",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Blossom",
+      "image": "flora.webp"
+    },
+    {
+      "id": "grave",
+      "type": "character",
+      "name": {
+        "en": "Grave",
+        "kr": "그레이브",
+        "jp": "グレイブ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "fire",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Superhuman",
+      "image": "grave.webp"
+    },
+    {
+      "id": "d-killer-wife",
+      "type": "character",
+      "name": {
+        "en": "D: Killer Wife",
+        "kr": "D : 킬러 와이프",
+        "jp": "D：キラーワイフ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Perilous Siege",
+      "code": "fire",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "d-killer-wife.webp"
+    },
+    {
+      "id": "bay",
+      "type": "character",
+      "name": {
+        "en": "Bay",
+        "kr": "베이",
+        "jp": "ベイ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Rewind",
+      "code": "fire",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Coach",
+      "image": "bay.webp"
+    },
+    {
+      "id": "clay",
+      "type": "character",
+      "name": {
+        "en": "Clay",
+        "kr": "클레이",
+        "jp": "クレイ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Rewind",
+      "code": "electric",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Coach",
+      "image": "clay.webp"
+    },
+    {
+      "id": "kilo",
+      "type": "character",
+      "name": {
+        "en": "Kilo",
+        "kr": "킬로",
+        "jp": "キロ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Heavy Gram",
+      "code": "fire",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "kilo.webp"
+    },
+    {
+      "id": "ark-ranger-black",
+      "type": "character",
+      "name": {
+        "en": "Ark Ranger Black",
+        "kr": "아크레인저 블랙",
+        "jp": "アークレンジャー・ブラック"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Ark Rangers",
+      "code": "wind",
+      "burst": "III",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "ark-ranger-black.webp"
+    },
+    {
+      "id": "soda-twinkling-bunny",
+      "type": "character",
+      "name": {
+        "en": "Soda: Twinkling Bunny",
+        "kr": "소다 : 트윙클링 바니",
+        "jp": "ソーダ：トゥインクルバニー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "iron",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Master",
+      "image": "soda-twinkling-bunny.webp"
+    },
+    {
+      "id": "alice-wonderland-bunny",
+      "type": "character",
+      "name": {
+        "en": "Alice: Wonderland Bunny",
+        "kr": "앨리스 : 원더랜드 바니",
+        "jp": "アリス：ワンダーランドバニー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Unlimited",
+      "code": "water",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Rabbit",
+      "image": "alice-wonderland-bunny.webp"
+    },
+    {
+      "id": "rosanna-chic-ocean",
+      "type": "character",
+      "name": {
+        "en": "Rosanna: Chic Ocean",
+        "kr": "로산나 : 시크 오션",
+        "jp": "ロザンナ：シックオーシャン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "wind",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Mister",
+      "image": "rosanna-chic-ocean.webp"
+    },
+    {
+      "id": "sakura-bloom-in-summer",
+      "type": "character",
+      "name": {
+        "en": "Sakura: Bloom in Summer",
+        "kr": "사쿠라 : 블룸 인 서머",
+        "jp": "サクラ：ブルーム・イン・サマー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "wind",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander-kun",
+      "image": "sakura-bloom-in-summer.webp"
+    },
+    {
+      "id": "phantom",
+      "type": "character",
+      "name": {
+        "en": "Phantom",
+        "kr": "팬텀",
+        "jp": "ファントム"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Best Seller",
+      "code": "water",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Monsieur",
+      "image": "phantom.webp"
+    },
+    {
+      "id": "quency-escape-queen",
+      "type": "character",
+      "name": {
+        "en": "Quency: Escape Queen",
+        "kr": "퀀시 : 이스케이프 퀸",
+        "jp": "クエンシー：エスケープクイーン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Real Kindness",
+      "code": "water",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Instructor and Counselor",
+      "image": "quency-escape-queen.webp"
+    },
+    {
+      "id": "rapunzel-pure-grace",
+      "type": "character",
+      "name": {
+        "en": "Rapunzel: Pure Grace",
+        "kr": "라푼젤 : 퓨어 그레이스",
+        "jp": "ラプンツェル：ピュアグレイス"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "iron",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Believer",
+      "image": "rapunzel-pure-grace.webp"
+    },
+    {
+      "id": "little-mermaid",
+      "type": "character",
+      "name": {
+        "en": "Little Mermaid",
+        "kr": "리틀 머메이드",
+        "jp": "リトルマーメイド"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "wind",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Prince",
+      "image": "little-mermaid.webp"
+    },
+    {
+      "id": "maiden-ice-rose",
+      "type": "character",
+      "name": {
+        "en": "Maiden: Ice Rose",
+        "kr": "메이든 : 아이스 로즈",
+        "jp": "メイデン：アイスローズ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Extrinsic",
+      "code": "electric",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "maiden-ice-rose.webp"
+    },
+    {
+      "id": "guillotine-winter-slayer",
+      "type": "character",
+      "name": {
+        "en": "Guillotine: Winter Slayer",
+        "kr": "길로틴 : 윈터 슬레이어",
+        "jp": "ギロチン：ウィンタースレイヤー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Extrinsic",
+      "code": "water",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Partner",
+      "image": "guillotine-winter-slayer.webp"
+    },
+    {
+      "id": "rapi-red-hood",
+      "type": "character",
+      "name": {
+        "en": "Rapi: Red Hood",
+        "kr": "라피 : 레드 후드",
+        "jp": "ラピ：レッドフード"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "rapi-red-hood.webp"
+    },
+    {
+      "id": "mast-romantic-maid",
+      "type": "character",
+      "name": {
+        "en": "Mast: Romantic Maid",
+        "kr": "마스트 : 로망틱 메이드",
+        "jp": "マスト：ロマンチックメイド"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "water",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "mast-romantic-maid.webp"
+    },
+    {
+      "id": "anchor-innocent-maid",
+      "type": "character",
+      "name": {
+        "en": "Anchor: Innocent Maid",
+        "kr": "앵커 : 이노센트 메이드",
+        "jp": "アンカー：イノセントメイド"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "water",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "anchor-innocent-maid.webp"
+    },
+    {
+      "id": "avistar",
+      "type": "character",
+      "name": {
+        "en": "Avistar",
+        "kr": "아비스타",
+        "jp": "アビスタ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Overseer",
+      "code": "electric",
+      "burst": "I",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Person of Interest",
+      "image": "avistar.webp"
+    },
+    {
+      "id": "trina",
+      "type": "character",
+      "name": {
+        "en": "Trina",
+        "kr": "트리나",
+        "jp": "トリナ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Botanic Garden",
+      "code": "electric",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Sun",
+      "image": "trina.webp"
+    },
+    {
+      "id": "bready",
+      "type": "character",
+      "name": {
+        "en": "Bready",
+        "kr": "브래디",
+        "jp": "ブレッディ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cooking Oil",
+      "code": "water",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Bonne Bouche",
+      "image": "bready.webp"
+    },
+    {
+      "id": "crust",
+      "type": "character",
+      "name": {
+        "en": "Crust",
+        "kr": "크러스트",
+        "jp": "クラスト"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cooking Oil",
+      "code": "water",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Mr. Gourmand",
+      "image": "crust.webp"
+    },
+    {
+      "id": "mecha-shifty",
+      "type": "character",
+      "name": {
+        "en": "Mecha Shifty",
+        "kr": "메카 시프티",
+        "jp": "メカシフティー"
+      },
+      "rarity": "R",
+      "manufacturer": null,
+      "squad": null,
+      "code": "water",
+      "burst": "I",
+      "year": null,
+      "bust": null,
+      "honorific": "Human",
+      "image": "mecha-shifty.webp"
+    },
+    {
+      "id": "mihara-bonding-chain",
+      "type": "character",
+      "name": {
+        "en": "Mihara: Bonding Chain",
+        "kr": "미하라 : 본딩 체인",
+        "jp": "ミハラ：ボンディングチェーン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Wardress",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "mihara-bonding-chain.webp"
+    },
+    {
+      "id": "mori",
+      "type": "character",
+      "name": {
+        "en": "Mori",
+        "kr": "모리",
+        "jp": "モリー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Incubator",
+      "code": "wind",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Jarhead/Evaluator",
+      "image": "mori.webp"
+    },
+    {
+      "id": "mint",
+      "type": "character",
+      "name": {
+        "en": "Mint",
+        "kr": "민트",
+        "jp": "ミント"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "T.T. STAR",
+      "code": "iron",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Kitten",
+      "image": "mint.webp"
+    },
+    {
+      "id": "prika",
+      "type": "character",
+      "name": {
+        "en": "Prika",
+        "kr": "프리카",
+        "jp": "プリカ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "T.T. STAR",
+      "code": "water",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Muse",
+      "image": "prika.webp"
+    },
+    {
+      "id": "arcana",
+      "type": "character",
+      "name": {
+        "en": "Arcana",
+        "kr": "아르카나",
+        "jp": "アルカナ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Best Seller",
+      "code": "electric",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "arcana.webp"
+    },
+    {
+      "id": "sora",
+      "type": "character",
+      "name": {
+        "en": "Sora",
+        "kr": "소라",
+        "jp": "ソラ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Over the Horizon",
+      "code": "wind",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "sora.webp"
+    },
+    {
+      "id": "elegg-boom-and-shock",
+      "type": "character",
+      "name": {
+        "en": "Elegg: Boom and Shock",
+        "kr": "일레그 : 붐 앤 쇼크",
+        "jp": "エレグ：ブーム・アンド・ショック"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Electric Shock",
+      "code": "water",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Mr. Commander",
+      "image": "elegg-boom-and-shock.webp"
+    },
+    {
+      "id": "dorothy-serendipity",
+      "type": "character",
+      "name": {
+        "en": "Dorothy: Serendipity",
+        "kr": "도로시 : 세렌디피티",
+        "jp": "ドロシー：セレンディピティ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "water",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Your grace",
+      "image": "dorothy-serendipity.webp"
+    },
+    {
+      "id": "emma-tactical-upgrade",
+      "type": "character",
+      "name": {
+        "en": "Emma: Tactical Upgrade",
+        "kr": "엠마 : 택티컬 업",
+        "jp": "エマ：タクティカル・アップ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "emma-tactical-upgrade.webp"
+    },
+    {
+      "id": "eunhwa-tactical-upgrade",
+      "type": "character",
+      "name": {
+        "en": "Eunhwa: Tactical Upgrade",
+        "kr": "은화 : 택티컬 업",
+        "jp": "ウンファ：タクティカル・アップ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Weakling",
+      "image": "eunhwa-tactical-upgrade.webp"
+    },
+    {
+      "id": "vesti-tactical-upgrade",
+      "type": "character",
+      "name": {
+        "en": "Vesti: Tactical Upgrade",
+        "kr": "베스티 : 택티컬 업",
+        "jp": "ベスティー：タクティカル・アップ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "vesti-tactical-upgrade.webp"
+    },
+    {
+      "id": "nayuta",
+      "type": "character",
+      "name": {
+        "en": "Nayuta",
+        "kr": "나유타",
+        "jp": "ナユタ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Pioneer",
+      "code": "wind",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Great hero",
+      "image": "nayuta.webp"
+    },
+    {
+      "id": "ade-agent-bunny",
+      "type": "character",
+      "name": {
+        "en": "Ade: Agent Bunny",
+        "kr": "에이드 : 에이전트 바니",
+        "jp": "エード：エージェントバニー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "iron",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Master",
+      "image": "ade-agent-bunny.webp"
+    },
+    {
+      "id": "milk-blooming-bunny",
+      "type": "character",
+      "name": {
+        "en": "Milk: Blooming Bunny",
+        "kr": "밀크 : 블루밍 바니",
+        "jp": "ミルク：ブルーミングバニー"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "iron",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Pal",
+      "image": "milk-blooming-bunny.webp"
+    },
+    {
+      "id": "velvet",
+      "type": "character",
+      "name": {
+        "en": "Velvet",
+        "kr": "벨벳",
+        "jp": "ベルベット"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "wind",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Master",
+      "image": "velvet.webp"
+    },
+    {
+      "id": "delta-ninja-thief",
+      "type": "character",
+      "name": {
+        "en": "Delta: Ninja Thief",
+        "kr": "델타 : 닌자 시프",
+        "jp": "デルタ：ニンジャシーフ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "The Scouts",
+      "code": "water",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "delta-ninja-thief.webp"
+    },
+    {
+      "id": "soline-frost-ticket",
+      "type": "character",
+      "name": {
+        "en": "Soline: Frost Ticket",
+        "kr": "솔린 : 프로스트 티켓",
+        "jp": "ソリン：フロストチケット"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "water",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "soline-frost-ticket.webp"
+    },
+    {
+      "id": "diesel-winter-sweets",
+      "type": "character",
+      "name": {
+        "en": "Diesel: Winter Sweets",
+        "kr": "디젤 : 윈터 스위츠",
+        "jp": "ディーゼル：ウィンタースイーツ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "diesel-winter-sweets.webp"
+    },
+    {
+      "id": "brid-silent-track",
+      "type": "character",
+      "name": {
+        "en": "Brid: Silent Track",
+        "kr": "브리드 : 사일런트 트랙",
+        "jp": "ブリッド：サイレントトラック"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "fire",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "brid-silent-track.webp"
+    },
+    {
+      "id": "snow-white-heavy-arms",
+      "type": "character",
+      "name": {
+        "en": "Snow White: Heavy Arms",
+        "kr": "스노우 화이트 : 헤비암즈",
+        "jp": "スノーホワイト：ヘビーアームズ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "water",
+      "burst": "III",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "snow-white-heavy-arms.webp"
+    },
+    {
+      "id": "label",
+      "type": "character",
+      "name": {
+        "en": "Label",
+        "kr": "레이블",
+        "jp": "レーベル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Best Seller",
+      "code": "iron",
+      "burst": "I",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "label.webp"
+    },
+    {
+      "id": "arcana-fortune-mate",
+      "type": "character",
+      "name": {
+        "en": "Arcana: Fortune Mate",
+        "kr": "아르카나 : 포츈 메이트",
+        "jp": "アルカナ：フォーチュンメイト"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Best Seller",
+      "code": "fire",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "arcana-fortune-mate.webp"
+    },
+    {
+      "id": "mekami-shifty",
+      "type": "character",
+      "name": {
+        "en": "Mekami Shifty",
+        "kr": "메카미 시프티",
+        "jp": "メカミシフティー"
+      },
+      "rarity": "R",
+      "manufacturer": null,
+      "squad": null,
+      "code": "water",
+      "burst": null,
+      "year": null,
+      "bust": null,
+      "honorific": "Human",
+      "image": "mekami-shifty.webp"
+    },
+    {
+      "id": "snow-crane",
+      "type": "character",
+      "name": {
+        "en": "Snow Crane",
+        "kr": "백학",
+        "jp": "シラツル"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Veiled Order",
+      "code": "water",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Friend",
+      "image": "snow-crane.webp"
+    },
+    {
+      "id": "anis-star",
+      "type": "character",
+      "name": {
+        "en": "Anis: Star",
+        "kr": "아니스 : 스타",
+        "jp": "アニス：スター"
+      },
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Counters",
+      "code": "electric",
+      "burst": "I",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "anis-star.webp"
+    },
+    {
+      "id": "neon-vision-eye",
+      "type": "character",
+      "name": {
+        "en": "Neon: Vision Eye",
+        "kr": "네온 : 비전 아이",
+        "jp": "ネオン"
+      },
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Counters",
+      "code": "electric",
+      "burst": "III",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Master",
+      "image": "neon-vision-eye.webp"
+    },
+    {
+      "id": "cinderella-crystal-wave",
+      "type": "character",
+      "name": {
+        "en": "Cinderella: Crystal Wave",
+        "kr": "신데렐라 : 크리스탈 웨이브",
+        "jp": "シンデレラ：クリスタルウェーブ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "iron",
+      "burst": "III",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Prince",
+      "image": "cinderella-crystal-wave.webp"
+    },
+    {
+      "id": "marciana-marine-study",
+      "type": "character",
+      "name": {
+        "en": "Marciana: Marine Study",
+        "kr": "마르차나 : 마린 스터디",
+        "jp": "マルチャーナ：マリンスタディ"
+      },
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Academia",
+      "code": "iron",
+      "burst": "III",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "marciana-marine-study.webp"
+    },
+    {
+      "id": "brid-model-worker",
+      "type": "skin",
+      "baseId": "brid",
+      "name": {
+        "en": "Brid",
+        "kr": "브리드",
+        "jp": "ブリッド"
+      },
+      "variant": "Model Worker",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "brid-model-worker.webp"
+    },
+    {
+      "id": "brid-black-moon",
+      "type": "skin",
+      "baseId": "brid",
+      "name": {
+        "en": "Brid",
+        "kr": "브리드",
+        "jp": "ブリッド"
+      },
+      "variant": "Black Moon",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "brid-black-moon.webp"
+    },
+    {
+      "id": "d-killer-wife-secret-party-cleaner",
+      "type": "skin",
+      "baseId": "d-killer-wife",
+      "name": {
+        "en": "D: Killer Wife",
+        "kr": "D : 킬러 와이프",
+        "jp": "D：キラーワイフ"
+      },
+      "variant": "Secret Party Cleaner",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Perilous Siege",
+      "code": "fire",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "d-killer-wife-secret-party-cleaner.webp"
+    },
+    {
+      "id": "d-killer-wife-secret-police",
+      "type": "skin",
+      "baseId": "d-killer-wife",
+      "name": {
+        "en": "D: Killer Wife",
+        "kr": "D : 킬러 와이프",
+        "jp": "D：キラーワイフ"
+      },
+      "variant": "Secret Police",
+      "series": "Halloween Night",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Perilous Siege",
+      "code": "fire",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "d-killer-wife-secret-police.webp"
+    },
+    {
+      "id": "diesel-black-sunday",
+      "type": "skin",
+      "baseId": "diesel",
+      "name": {
+        "en": "Diesel",
+        "kr": "디젤",
+        "jp": "ディーゼル"
+      },
+      "variant": "Black Sunday",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "diesel-black-sunday.webp"
+    },
+    {
+      "id": "diesel-strawberry-flower",
+      "type": "skin",
+      "baseId": "diesel",
+      "name": {
+        "en": "Diesel",
+        "kr": "디젤",
+        "jp": "ディーゼル"
+      },
+      "variant": "Strawberry Flower",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "diesel-strawberry-flower.webp"
+    },
+    {
+      "id": "diesel-midnight-strawberry",
+      "type": "skin",
+      "baseId": "diesel",
+      "name": {
+        "en": "Diesel",
+        "kr": "디젤",
+        "jp": "ディーゼル"
+      },
+      "variant": "Midnight Strawberry",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Infinity Rail",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "diesel-midnight-strawberry.webp"
+    },
+    {
+      "id": "eh-junkyard-vanguard",
+      "type": "skin",
+      "baseId": "eh",
+      "name": {
+        "en": "E.H.",
+        "kr": "E.H.",
+        "jp": "E.H."
+      },
+      "variant": "Junkyard Vanguard",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Exotic",
+      "code": "wind",
+      "burst": "III",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "eh-junkyard-vanguard.webp"
+    },
+    {
+      "id": "emma-color-me-red",
+      "type": "skin",
+      "baseId": "emma",
+      "name": {
+        "en": "Emma",
+        "kr": "엠마",
+        "jp": "エマ"
+      },
+      "variant": "Color Me Red",
+      "series": "Snow Crystal",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "emma-color-me-red.webp"
+    },
+    {
+      "id": "emma-office-therapy",
+      "type": "skin",
+      "baseId": "emma",
+      "name": {
+        "en": "Emma",
+        "kr": "엠마",
+        "jp": "エマ"
+      },
+      "variant": "Office Therapy",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "emma-office-therapy.webp"
+    },
+    {
+      "id": "emma-tactical-upgrade-secret-therapy",
+      "type": "skin",
+      "baseId": "emma-tactical-upgrade",
+      "name": {
+        "en": "Emma: Tactical Upgrade",
+        "kr": "엠마 : 택티컬 업",
+        "jp": "エマ：タクティカル・アップ"
+      },
+      "variant": "Secret Therapy",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "emma-tactical-upgrade-secret-therapy.webp"
+    },
+    {
+      "id": "eunhwa-tactical-upgrade-day-off",
+      "type": "skin",
+      "baseId": "eunhwa-tactical-upgrade",
+      "name": {
+        "en": "Eunhwa: Tactical Upgrade",
+        "kr": "은화 : 택티컬 업",
+        "jp": "ウンファ：タクティカル・アップ"
+      },
+      "variant": "Day Off",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Weakling",
+      "image": "eunhwa-tactical-upgrade-day-off.webp"
+    },
+    {
+      "id": "guillotine-dark-tracer",
+      "type": "skin",
+      "baseId": "guillotine",
+      "name": {
+        "en": "Guillotine",
+        "kr": "길로틴",
+        "jp": "ギロチン"
+      },
+      "variant": "Dark Tracer",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Extrinsic",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Partner",
+      "image": "guillotine-dark-tracer.webp"
+    },
+    {
+      "id": "helm-chandelier",
+      "type": "skin",
+      "baseId": "helm",
+      "name": {
+        "en": "Helm",
+        "kr": "헬름",
+        "jp": "ヘルム"
+      },
+      "variant": "Chandelier",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Subordinate",
+      "image": "helm-chandelier.webp"
+    },
+    {
+      "id": "helm-post-shower-moment",
+      "type": "skin",
+      "baseId": "helm",
+      "name": {
+        "en": "Helm",
+        "kr": "헬름",
+        "jp": "ヘルム"
+      },
+      "variant": "Post-Shower Moment",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Subordinate",
+      "image": "helm-post-shower-moment.webp"
+    },
+    {
+      "id": "k-undercover",
+      "type": "skin",
+      "baseId": "k",
+      "name": {
+        "en": "K",
+        "kr": "K",
+        "jp": "K"
+      },
+      "variant": "Undercover",
+      "series": "Halloween Night",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Perilous Siege",
+      "code": "electric",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "k-undercover.webp"
+    },
+    {
+      "id": "maiden-covert-nurse",
+      "type": "skin",
+      "baseId": "maiden",
+      "name": {
+        "en": "Maiden",
+        "kr": "메이든",
+        "jp": "メイデン"
+      },
+      "variant": "Covert Nurse",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Extrinsic",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "maiden-covert-nurse.webp"
+    },
+    {
+      "id": "maiden-under-the-sun",
+      "type": "skin",
+      "baseId": "maiden",
+      "name": {
+        "en": "Maiden",
+        "kr": "메이든",
+        "jp": "メイデン"
+      },
+      "variant": "Under the Sun",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Extrinsic",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "maiden-under-the-sun.webp"
+    },
+    {
+      "id": "marciana-school-days",
+      "type": "skin",
+      "baseId": "marciana",
+      "name": {
+        "en": "Marciana",
+        "kr": "마르차나",
+        "jp": "マルチャーナ"
+      },
+      "variant": "School Days",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Academia",
+      "code": "iron",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "marciana-school-days.webp"
+    },
+    {
+      "id": "mast-a-pirates-heart",
+      "type": "skin",
+      "baseId": "mast",
+      "name": {
+        "en": "Mast",
+        "kr": "마스트",
+        "jp": "マスト"
+      },
+      "variant": "A Pirate's Heart",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "mast-a-pirates-heart.webp"
+    },
+    {
+      "id": "mast-mast-the-diver",
+      "type": "skin",
+      "baseId": "mast",
+      "name": {
+        "en": "Mast",
+        "kr": "마스트",
+        "jp": "マスト"
+      },
+      "variant": "Mast the Diver",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "mast-mast-the-diver.webp"
+    },
+    {
+      "id": "mast-romantic-maid-tea-service",
+      "type": "skin",
+      "baseId": "mast-romantic-maid",
+      "name": {
+        "en": "Mast: Romantic Maid",
+        "kr": "마스트 : 로망틱 메이드",
+        "jp": "マスト：ロマンチックメイド"
+      },
+      "variant": "Tea Service",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "water",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "mast-romantic-maid-tea-service.webp"
+    },
+    {
+      "id": "miranda-thief-of-justice",
+      "type": "skin",
+      "baseId": "miranda",
+      "name": {
+        "en": "Miranda",
+        "kr": "미란다",
+        "jp": "ミランダ"
+      },
+      "variant": "Thief of Justice",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "A.C.P.U.",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "miranda-thief-of-justice.webp"
+    },
+    {
+      "id": "poli-sweet-holic",
+      "type": "skin",
+      "baseId": "poli",
+      "name": {
+        "en": "Poli",
+        "kr": "폴리",
+        "jp": "ポリ"
+      },
+      "variant": "Sweet Holic",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "A.C.P.U.",
+      "code": "water",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "poli-sweet-holic.webp"
+    },
+    {
+      "id": "poli-cheer-up-police",
+      "type": "skin",
+      "baseId": "poli",
+      "name": {
+        "en": "Poli",
+        "kr": "폴리",
+        "jp": "ポリ"
+      },
+      "variant": "Cheer Up Police",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "A.C.P.U.",
+      "code": "water",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "poli-cheer-up-police.webp"
+    },
+    {
+      "id": "privaty-government-grunt",
+      "type": "skin",
+      "baseId": "privaty",
+      "name": {
+        "en": "Privaty",
+        "kr": "프리바티",
+        "jp": "プリバティ"
+      },
+      "variant": "Government Grunt",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Triangle",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "privaty-government-grunt.webp"
+    },
+    {
+      "id": "privaty-banquet-princess",
+      "type": "skin",
+      "baseId": "privaty",
+      "name": {
+        "en": "Privaty",
+        "kr": "프리바티",
+        "jp": "プリバティ"
+      },
+      "variant": "Banquet Princess",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Triangle",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "privaty-banquet-princess.webp"
+    },
+    {
+      "id": "privaty-destined-in-blue",
+      "type": "skin",
+      "baseId": "privaty",
+      "name": {
+        "en": "Privaty",
+        "kr": "프리바티",
+        "jp": "プリバティ"
+      },
+      "variant": "Destined in Blue",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Triangle",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "privaty-destined-in-blue.webp"
+    },
+    {
+      "id": "privaty-sharp-lesson",
+      "type": "skin",
+      "baseId": "privaty",
+      "name": {
+        "en": "Privaty",
+        "kr": "프리바티",
+        "jp": "プリバティ"
+      },
+      "variant": "Sharp Lesson",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Triangle",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "privaty-sharp-lesson.webp"
+    },
+    {
+      "id": "rapi-red-hood-red-flavor",
+      "type": "skin",
+      "baseId": "rapi-red-hood",
+      "name": {
+        "en": "Rapi: Red Hood",
+        "kr": "라피 : 레드 후드",
+        "jp": "ラピ：レッドフード"
+      },
+      "variant": "Red Flavor",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "rapi-red-hood-red-flavor.webp"
+    },
+    {
+      "id": "rapi-red-hood-cherished-red",
+      "type": "skin",
+      "baseId": "rapi-red-hood",
+      "name": {
+        "en": "Rapi: Red Hood",
+        "kr": "라피 : 레드 후드",
+        "jp": "ラピ：レッドフード"
+      },
+      "variant": "Cherished Red",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "rapi-red-hood-cherished-red.webp"
+    },
+    {
+      "id": "rapi-red-hood-shining-light",
+      "type": "skin",
+      "baseId": "rapi-red-hood",
+      "name": {
+        "en": "Rapi: Red Hood",
+        "kr": "라피 : 레드 후드",
+        "jp": "ラピ：レッドフード"
+      },
+      "variant": "Shining Light",
+      "series": "Another Dream",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "rapi-red-hood-shining-light.webp"
+    },
+    {
+      "id": "signal-dramatic-chocolate",
+      "type": "skin",
+      "baseId": "signal",
+      "name": {
+        "en": "Signal",
+        "kr": "시그널",
+        "jp": "シグナル"
+      },
+      "variant": "Dramatic Chocolate",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "The Scouts",
+      "code": "fire",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "signal-dramatic-chocolate.webp"
+    },
+    {
+      "id": "sora-spring-flight",
+      "type": "skin",
+      "baseId": "sora",
+      "name": {
+        "en": "Sora",
+        "kr": "소라",
+        "jp": "ソラ"
+      },
+      "variant": "Spring Flight",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Over the Horizon",
+      "code": "wind",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "sora-spring-flight.webp"
+    },
+    {
+      "id": "vesti-ark-mage",
+      "type": "skin",
+      "baseId": "vesti",
+      "name": {
+        "en": "Vesti",
+        "kr": "베스티",
+        "jp": "ベスティー"
+      },
+      "variant": "Ark Mage",
+      "series": "Another Dream",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "water",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "vesti-ark-mage.webp"
+    },
+    {
+      "id": "vesti-tactical-upgrade-pure-beginner",
+      "type": "skin",
+      "baseId": "vesti-tactical-upgrade",
+      "name": {
+        "en": "Vesti: Tactical Upgrade",
+        "kr": "베스티 : 택티컬 업",
+        "jp": "ベスティー：タクティカル・アップ"
+      },
+      "variant": "Pure Beginner",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "Absolute",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "vesti-tactical-upgrade-pure-beginner.webp"
+    },
+    {
+      "id": "zwei-first-festa",
+      "type": "skin",
+      "baseId": "zwei",
+      "name": {
+        "en": "Zwei",
+        "kr": "츠바이",
+        "jp": "ツバイ"
+      },
+      "variant": "First Festa",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "School Circle",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "zwei-first-festa.webp"
+    },
+    {
+      "id": "zwei-spring-stroll",
+      "type": "skin",
+      "baseId": "zwei",
+      "name": {
+        "en": "Zwei",
+        "kr": "츠바이",
+        "jp": "ツバイ"
+      },
+      "variant": "Spring Stroll",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "elysion",
+      "squad": "School Circle",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "zwei-spring-stroll.webp"
+    },
+    {
+      "id": "anchor-anchor-the-diver",
+      "type": "skin",
+      "baseId": "anchor",
+      "name": {
+        "en": "Anchor",
+        "kr": "앵커",
+        "jp": "アンカー"
+      },
+      "variant": "Anchor the Diver",
+      "series": "Summer Business",
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Aegis",
+      "code": "wind",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Captain",
+      "image": "anchor-anchor-the-diver.webp"
+    },
+    {
+      "id": "neon-bling-bullet",
+      "type": "skin",
+      "baseId": "neon",
+      "name": {
+        "en": "Neon",
+        "kr": "네온",
+        "jp": "ネオン"
+      },
+      "variant": "Bling Bullet",
+      "series": "Halcyon Days",
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Master",
+      "image": "neon-bling-bullet.webp"
+    },
+    {
+      "id": "rapi-white-promise",
+      "type": "skin",
+      "baseId": "rapi",
+      "name": {
+        "en": "Rapi",
+        "kr": "라피",
+        "jp": "ラピ"
+      },
+      "variant": "White Promise",
+      "series": "White Promise",
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "rapi-white-promise.webp"
+    },
+    {
+      "id": "rapi-classic-vacation",
+      "type": "skin",
+      "baseId": "rapi",
+      "name": {
+        "en": "Rapi",
+        "kr": "라피",
+        "jp": "ラピ"
+      },
+      "variant": "Classic Vacation",
+      "series": "Summer Business",
+      "rarity": "SR",
+      "manufacturer": "elysion",
+      "squad": "Counters",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "rapi-classic-vacation.webp"
+    },
+    {
+      "id": "centi-supreme-holiday",
+      "type": "skin",
+      "baseId": "centi",
+      "name": {
+        "en": "Centi",
+        "kr": "센티",
+        "jp": "センチ"
+      },
+      "variant": "Supreme Holiday",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Mighty Tools",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Boss",
+      "image": "centi-supreme-holiday.webp"
+    },
+    {
+      "id": "centi-ocean-repair",
+      "type": "skin",
+      "baseId": "centi",
+      "name": {
+        "en": "Centi",
+        "kr": "센티",
+        "jp": "センチ"
+      },
+      "variant": "Ocean Repair",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Mighty Tools",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Boss",
+      "image": "centi-ocean-repair.webp"
+    },
+    {
+      "id": "drake-villain-racer",
+      "type": "skin",
+      "baseId": "drake",
+      "name": {
+        "en": "Drake",
+        "kr": "드레이크",
+        "jp": "ドレイク"
+      },
+      "variant": "Villain Racer",
+      "series": "Engine of Dreams",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Matis",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Moron",
+      "image": "drake-villain-racer.webp"
+    },
+    {
+      "id": "drake-maid-for-villain",
+      "type": "skin",
+      "baseId": "drake",
+      "name": {
+        "en": "Drake",
+        "kr": "드레이크",
+        "jp": "ドレイク"
+      },
+      "variant": "Maid For Villain",
+      "series": "Sweet Dreams",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Matis",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Moron",
+      "image": "drake-maid-for-villain.webp"
+    },
+    {
+      "id": "ein-handmade-festa",
+      "type": "skin",
+      "baseId": "ein",
+      "name": {
+        "en": "Ein",
+        "kr": "아인",
+        "jp": "アイン"
+      },
+      "variant": "Handmade Festa",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "School Circle",
+      "code": "electric",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "ein-handmade-festa.webp"
+    },
+    {
+      "id": "jackal-class-troublemaker",
+      "type": "skin",
+      "baseId": "jackal",
+      "name": {
+        "en": "Jackal",
+        "kr": "자칼",
+        "jp": "ジャッカル"
+      },
+      "variant": "Class Troublemaker",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Exotic",
+      "code": "iron",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "jackal-class-troublemaker.webp"
+    },
+    {
+      "id": "julia-mild-nocturne",
+      "type": "skin",
+      "baseId": "julia",
+      "name": {
+        "en": "Julia",
+        "kr": "율리아",
+        "jp": "ジュリア"
+      },
+      "variant": "Mild Nocturne",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Master Hand",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Conductor",
+      "image": "julia-mild-nocturne.webp"
+    },
+    {
+      "id": "julia-summer-romance",
+      "type": "skin",
+      "baseId": "julia",
+      "name": {
+        "en": "Julia",
+        "kr": "율리아",
+        "jp": "ジュリア"
+      },
+      "variant": "Summer Romance",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Master Hand",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Conductor",
+      "image": "julia-summer-romance.webp"
+    },
+    {
+      "id": "liter-guardfish",
+      "type": "skin",
+      "baseId": "liter",
+      "name": {
+        "en": "Liter",
+        "kr": "리타",
+        "jp": "リター"
+      },
+      "variant": "Guardfish",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Mighty Tools",
+      "code": "iron",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Greenhorn",
+      "image": "liter-guardfish.webp"
+    },
+    {
+      "id": "liter-cute-sunflower",
+      "type": "skin",
+      "baseId": "liter",
+      "name": {
+        "en": "Liter",
+        "kr": "리타",
+        "jp": "リター"
+      },
+      "variant": "Cute Sunflower",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Mighty Tools",
+      "code": "iron",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Greenhorn",
+      "image": "liter-cute-sunflower.webp"
+    },
+    {
+      "id": "maxwell-mechanic-white",
+      "type": "skin",
+      "baseId": "maxwell",
+      "name": {
+        "en": "Maxwell",
+        "kr": "맥스웰",
+        "jp": "マクスウェル"
+      },
+      "variant": "Mechanic White",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Matis",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Cutie",
+      "image": "maxwell-mechanic-white.webp"
+    },
+    {
+      "id": "mihara-bonding-chain-pain-eater",
+      "type": "skin",
+      "baseId": "mihara-bonding-chain",
+      "name": {
+        "en": "Mihara: Bonding Chain",
+        "kr": "미하라 : 본딩 체인",
+        "jp": "ミハラ：ボンディングチェーン"
+      },
+      "variant": "Pain Eater",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Wardress",
+      "code": "fire",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "mihara-bonding-chain-pain-eater.webp"
+    },
+    {
+      "id": "naga-elegant-date",
+      "type": "skin",
+      "baseId": "naga",
+      "name": {
+        "en": "Naga",
+        "kr": "나가",
+        "jp": "ナガ"
+      },
+      "variant": "Elegant Date",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Dazzling Pearl",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "naga-elegant-date.webp"
+    },
+    {
+      "id": "naga-last-girlhood",
+      "type": "skin",
+      "baseId": "naga",
+      "name": {
+        "en": "Naga",
+        "kr": "나가",
+        "jp": "ナガ"
+      },
+      "variant": "Last Girlhood",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Dazzling Pearl",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "naga-last-girlhood.webp"
+    },
+    {
+      "id": "naga-ring-ensemble",
+      "type": "skin",
+      "baseId": "naga",
+      "name": {
+        "en": "Naga",
+        "kr": "나가",
+        "jp": "ナガ"
+      },
+      "variant": "Ring Ensemble",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Dazzling Pearl",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "naga-ring-ensemble.webp"
+    },
+    {
+      "id": "pepper-ocean-vitamin",
+      "type": "skin",
+      "baseId": "pepper",
+      "name": {
+        "en": "Pepper",
+        "kr": "페퍼",
+        "jp": "ペッパー"
+      },
+      "variant": "Ocean Vitamin",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Seraphim",
+      "code": "wind",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "pepper-ocean-vitamin.webp"
+    },
+    {
+      "id": "quency-escape-queen-masquerade-swan",
+      "type": "skin",
+      "baseId": "quency-escape-queen",
+      "name": {
+        "en": "Quency: Escape Queen",
+        "kr": "퀀시 : 이스케이프 퀸",
+        "jp": "クエンシー：エスケープクイーン"
+      },
+      "variant": "Masquerade Swan",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Real Kindness",
+      "code": "water",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Instructor and Counselor",
+      "image": "quency-escape-queen-masquerade-swan.webp"
+    },
+    {
+      "id": "sin-backstreet-dream",
+      "type": "skin",
+      "baseId": "sin",
+      "name": {
+        "en": "Sin",
+        "kr": "신",
+        "jp": "シン"
+      },
+      "variant": "Backstreet Dream",
+      "series": "Sweet Dreams",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Real Kindness",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Instructor",
+      "image": "sin-backstreet-dream.webp"
+    },
+    {
+      "id": "tia-lovely-date",
+      "type": "skin",
+      "baseId": "tia",
+      "name": {
+        "en": "Tia",
+        "kr": "티아",
+        "jp": "ティア"
+      },
+      "variant": "Lovely Date",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Dazzling Pearl",
+      "code": "iron",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "tia-lovely-date.webp"
+    },
+    {
+      "id": "tia-sweet-chef",
+      "type": "skin",
+      "baseId": "tia",
+      "name": {
+        "en": "Tia",
+        "kr": "티아",
+        "jp": "ティア"
+      },
+      "variant": "Sweet Chef",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Dazzling Pearl",
+      "code": "iron",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Teacher",
+      "image": "tia-sweet-chef.webp"
+    },
+    {
+      "id": "tove-baseball-fan",
+      "type": "skin",
+      "baseId": "tove",
+      "name": {
+        "en": "Tove",
+        "kr": "토브",
+        "jp": "トーブ"
+      },
+      "variant": "Baseball Fan",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Unlimited",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Survivalist",
+      "image": "tove-baseball-fan.webp"
+    },
+    {
+      "id": "tove-sunblaze",
+      "type": "skin",
+      "baseId": "tove",
+      "name": {
+        "en": "Tove",
+        "kr": "토브",
+        "jp": "トーブ"
+      },
+      "variant": "Sunblaze",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Unlimited",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Survivalist",
+      "image": "tove-sunblaze.webp"
+    },
+    {
+      "id": "trina-natural-white",
+      "type": "skin",
+      "baseId": "trina",
+      "name": {
+        "en": "Trina",
+        "kr": "트리나",
+        "jp": "トリナ"
+      },
+      "variant": "Natural White",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Botanic Garden",
+      "code": "electric",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Sun",
+      "image": "trina-natural-white.webp"
+    },
+    {
+      "id": "trony-sweet-step",
+      "type": "skin",
+      "baseId": "trony",
+      "name": {
+        "en": "Trony",
+        "kr": "트로니",
+        "jp": "トロニー"
+      },
+      "variant": "Sweet Step",
+      "series": "Sweet Dreams",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Electric Shock",
+      "code": "fire",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "trony-sweet-step.webp"
+    },
+    {
+      "id": "yuni-pretty-in-pink",
+      "type": "skin",
+      "baseId": "yuni",
+      "name": {
+        "en": "Yuni",
+        "kr": "{{hover|유니|Uni}}",
+        "jp": "ユニ"
+      },
+      "variant": "Pretty in Pink",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "missilis",
+      "squad": "Wardress",
+      "code": "fire",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "yuni-pretty-in-pink.webp"
+    },
+    {
+      "id": "ade-maid-in-spring",
+      "type": "skin",
+      "baseId": "ade",
+      "name": {
+        "en": "Ade",
+        "kr": "에이드",
+        "jp": "エード"
+      },
+      "variant": "Maid In Spring",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "wind",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Master",
+      "image": "ade-maid-in-spring.webp"
+    },
+    {
+      "id": "alice-sweet-home",
+      "type": "skin",
+      "baseId": "alice",
+      "name": {
+        "en": "Alice",
+        "kr": "앨리스",
+        "jp": "アリス"
+      },
+      "variant": "Sweet Home",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Unlimited",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Rabbity",
+      "image": "alice-sweet-home.webp"
+    },
+    {
+      "id": "alice-marchen-dream",
+      "type": "skin",
+      "baseId": "alice",
+      "name": {
+        "en": "Alice",
+        "kr": "앨리스",
+        "jp": "アリス"
+      },
+      "variant": "Märchen Dream",
+      "series": "Another Dream",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Unlimited",
+      "code": "fire",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Rabbity",
+      "image": "alice-marchen-dream.webp"
+    },
+    {
+      "id": "anis-star-starlight",
+      "type": "skin",
+      "baseId": "anis-star",
+      "name": {
+        "en": "Anis: Star",
+        "kr": "아니스 : 스타",
+        "jp": "アニス：スター"
+      },
+      "variant": "Starlight",
+      "series": "Awakening Fate",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Counters",
+      "code": "electric",
+      "burst": "I",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "anis-star-starlight.webp"
+    },
+    {
+      "id": "anis-star-tt-star",
+      "type": "skin",
+      "baseId": "anis-star",
+      "name": {
+        "en": "Anis: Star",
+        "kr": "아니스 : 스타",
+        "jp": "アニス：スター"
+      },
+      "variant": "T.T. Star",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Counters",
+      "code": "electric",
+      "burst": "I",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "anis-star-tt-star.webp"
+    },
+    {
+      "id": "bay-radiant-rabbit",
+      "type": "skin",
+      "baseId": "bay",
+      "name": {
+        "en": "Bay",
+        "kr": "베이",
+        "jp": "ベイ"
+      },
+      "variant": "Radiant Rabbit",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Rewind",
+      "code": "fire",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Coach",
+      "image": "bay-radiant-rabbit.webp"
+    },
+    {
+      "id": "biscuit-spring-puppy",
+      "type": "skin",
+      "baseId": "biscuit",
+      "name": {
+        "en": "Biscuit",
+        "kr": "비스킷",
+        "jp": "ビスケット"
+      },
+      "variant": "Spring Puppy",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Happy Zoo",
+      "code": "electric",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Trainer",
+      "image": "biscuit-spring-puppy.webp"
+    },
+    {
+      "id": "blanc-white-rabbit",
+      "type": "skin",
+      "baseId": "blanc",
+      "name": {
+        "en": "Blanc",
+        "kr": "블랑",
+        "jp": "ブラン"
+      },
+      "variant": "White Rabbit",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "wind",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Pit boss",
+      "image": "blanc-white-rabbit.webp"
+    },
+    {
+      "id": "blanc-no-77-batter",
+      "type": "skin",
+      "baseId": "blanc",
+      "name": {
+        "en": "Blanc",
+        "kr": "블랑",
+        "jp": "ブラン"
+      },
+      "variant": "No. 77 Batter",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "wind",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Pit boss",
+      "image": "blanc-no-77-batter.webp"
+    },
+    {
+      "id": "blanc-fortune-express",
+      "type": "skin",
+      "baseId": "blanc",
+      "name": {
+        "en": "Blanc",
+        "kr": "블랑",
+        "jp": "ブラン"
+      },
+      "variant": "Fortune Express",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "wind",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Pit boss",
+      "image": "blanc-fortune-express.webp"
+    },
+    {
+      "id": "bready-frosty-bite",
+      "type": "skin",
+      "baseId": "bready",
+      "name": {
+        "en": "Bready",
+        "kr": "브래디",
+        "jp": "ブレッディ"
+      },
+      "variant": "Frosty Bite",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cooking Oil",
+      "code": "water",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Bonne Bouche",
+      "image": "bready-frosty-bite.webp"
+    },
+    {
+      "id": "clay-cheer-up-training",
+      "type": "skin",
+      "baseId": "clay",
+      "name": {
+        "en": "Clay",
+        "kr": "클레이",
+        "jp": "クレイ"
+      },
+      "variant": "Cheer Up Training",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Rewind",
+      "code": "electric",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Coach",
+      "image": "clay-cheer-up-training.webp"
+    },
+    {
+      "id": "dolla-dark-rose",
+      "type": "skin",
+      "baseId": "dolla",
+      "name": {
+        "en": "Dolla",
+        "kr": "도라",
+        "jp": "ドラー"
+      },
+      "variant": "Dark Rose",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Talentum",
+      "code": "wind",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Client",
+      "image": "dolla-dark-rose.webp"
+    },
+    {
+      "id": "exia-joy-to-the-nerds",
+      "type": "skin",
+      "baseId": "exia",
+      "name": {
+        "en": "Exia",
+        "kr": "엑시아",
+        "jp": "エクシア"
+      },
+      "variant": "Joy to the Nerds",
+      "series": "Snow Crystal",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Protocol",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Noob",
+      "image": "exia-joy-to-the-nerds.webp"
+    },
+    {
+      "id": "exia-gamer",
+      "type": "skin",
+      "baseId": "exia",
+      "name": {
+        "en": "Exia",
+        "kr": "엑시아",
+        "jp": "エクシア"
+      },
+      "variant": "Gamer",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Protocol",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Noob",
+      "image": "exia-gamer.webp"
+    },
+    {
+      "id": "exia-hacker-rabbit",
+      "type": "skin",
+      "baseId": "exia",
+      "name": {
+        "en": "Exia",
+        "kr": "엑시아",
+        "jp": "エクシア"
+      },
+      "variant": "Hacker Rabbit",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Protocol",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Noob",
+      "image": "exia-hacker-rabbit.webp"
+    },
+    {
+      "id": "folkwang-moist-rabbit",
+      "type": "skin",
+      "baseId": "folkwang",
+      "name": {
+        "en": "Folkwang",
+        "kr": "폴크방",
+        "jp": "フォルクヴァン"
+      },
+      "variant": "Moist Rabbit",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Nepenthe",
+      "code": "water",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Coach",
+      "image": "folkwang-moist-rabbit.webp"
+    },
+    {
+      "id": "frima-sea-of-sloth",
+      "type": "skin",
+      "baseId": "frima",
+      "name": {
+        "en": "Frima",
+        "kr": "프림",
+        "jp": "プリム"
+      },
+      "variant": "Sea of Sloth",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "iron",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Hey",
+      "image": "frima-sea-of-sloth.webp"
+    },
+    {
+      "id": "leona-zoo-keeper",
+      "type": "skin",
+      "baseId": "leona",
+      "name": {
+        "en": "Leona",
+        "kr": "레오나",
+        "jp": "レオナ"
+      },
+      "variant": "Zoo Keeper",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Happy Zoo",
+      "code": "water",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Zoo Keeper",
+      "image": "leona-zoo-keeper.webp"
+    },
+    {
+      "id": "mary-medical-rabbit",
+      "type": "skin",
+      "baseId": "mary",
+      "name": {
+        "en": "Mary",
+        "kr": "메어리",
+        "jp": "メアリー"
+      },
+      "variant": "Medical Rabbit",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Seraphim",
+      "code": "water",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "mary-medical-rabbit.webp"
+    },
+    {
+      "id": "milk-extreme-fighter",
+      "type": "skin",
+      "baseId": "milk",
+      "name": {
+        "en": "Milk",
+        "kr": "밀크",
+        "jp": "ミルク"
+      },
+      "variant": "Extreme Fighter",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "water",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Pal",
+      "image": "milk-extreme-fighter.webp"
+    },
+    {
+      "id": "mint-fresh-mint",
+      "type": "skin",
+      "baseId": "mint",
+      "name": {
+        "en": "Mint",
+        "kr": "민트",
+        "jp": "ミント"
+      },
+      "variant": "Fresh Mint",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "T.T. STAR",
+      "code": "iron",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Kitten",
+      "image": "mint-fresh-mint.webp"
+    },
+    {
+      "id": "moran-off-duty-queen",
+      "type": "skin",
+      "baseId": "moran",
+      "name": {
+        "en": "Moran",
+        "kr": "목단",
+        "jp": "モラン"
+      },
+      "variant": "Off-Duty Queen",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Cadet",
+      "image": "moran-off-duty-queen.webp"
+    },
+    {
+      "id": "moran-king-of-flowers",
+      "type": "skin",
+      "baseId": "moran",
+      "name": {
+        "en": "Moran",
+        "kr": "목단",
+        "jp": "モラン"
+      },
+      "variant": "King of Flowers",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Cadet",
+      "image": "moran-king-of-flowers.webp"
+    },
+    {
+      "id": "noir-black-rabbit",
+      "type": "skin",
+      "baseId": "noir",
+      "name": {
+        "en": "Noir",
+        "kr": "누아르",
+        "jp": "ノワール"
+      },
+      "variant": "Black Rabbit",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "wind",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Pit boss",
+      "image": "noir-black-rabbit.webp"
+    },
+    {
+      "id": "noir-baseball-cheerleader",
+      "type": "skin",
+      "baseId": "noir",
+      "name": {
+        "en": "Noir",
+        "kr": "누아르",
+        "jp": "ノワール"
+      },
+      "variant": "Baseball Cheerleader",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "wind",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Pit boss",
+      "image": "noir-baseball-cheerleader.webp"
+    },
+    {
+      "id": "noise-cherry-blossom-stage",
+      "type": "skin",
+      "baseId": "noise",
+      "name": {
+        "en": "Noise",
+        "kr": "노이즈",
+        "jp": "ノイズ"
+      },
+      "variant": "Cherry Blossom Stage",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Prima Donna",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Producer",
+      "image": "noise-cherry-blossom-stage.webp"
+    },
+    {
+      "id": "noise-classic-diva",
+      "type": "skin",
+      "baseId": "noise",
+      "name": {
+        "en": "Noise",
+        "kr": "노이즈",
+        "jp": "ノイズ"
+      },
+      "variant": "Classic Diva",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Prima Donna",
+      "code": "electric",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Producer",
+      "image": "noise-classic-diva.webp"
+    },
+    {
+      "id": "novel-penguin-holmes",
+      "type": "skin",
+      "baseId": "novel",
+      "name": {
+        "en": "Novel",
+        "kr": "노벨",
+        "jp": "ノベル"
+      },
+      "variant": "Penguin Holmes",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Protocol",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Watson",
+      "image": "novel-penguin-holmes.webp"
+    },
+    {
+      "id": "novel-detective-nurse",
+      "type": "skin",
+      "baseId": "novel",
+      "name": {
+        "en": "Novel",
+        "kr": "노벨",
+        "jp": "ノベル"
+      },
+      "variant": "Detective Nurse",
+      "series": "Halloween Night",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Protocol",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Watson",
+      "image": "novel-detective-nurse.webp"
+    },
+    {
+      "id": "prika-cool-paprika",
+      "type": "skin",
+      "baseId": "prika",
+      "name": {
+        "en": "Prika",
+        "kr": "프리카",
+        "jp": "プリカ"
+      },
+      "variant": "Cool Paprika",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "T.T. STAR",
+      "code": "water",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Muse",
+      "image": "prika-cool-paprika.webp"
+    },
+    {
+      "id": "rosanna-ms-dangerous",
+      "type": "skin",
+      "baseId": "rosanna",
+      "name": {
+        "en": "Rosanna",
+        "kr": "로산나",
+        "jp": "ロザンナ"
+      },
+      "variant": "Ms. Dangerous",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "electric",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Mister",
+      "image": "rosanna-ms-dangerous.webp"
+    },
+    {
+      "id": "rouge-unlucky-rabbit",
+      "type": "skin",
+      "baseId": "rouge",
+      "name": {
+        "en": "Rouge",
+        "kr": "루주",
+        "jp": "ルージュ"
+      },
+      "variant": "Unlucky Rabbit",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "777",
+      "code": "electric",
+      "burst": "I",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Highroller",
+      "image": "rouge-unlucky-rabbit.webp"
+    },
+    {
+      "id": "rupee-rabbit-deluxe",
+      "type": "skin",
+      "baseId": "rupee",
+      "name": {
+        "en": "Rupee",
+        "kr": "루피",
+        "jp": "ルピー"
+      },
+      "variant": "Rabbit Deluxe",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Talentum",
+      "code": "iron",
+      "burst": "II",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Sweetie",
+      "image": "rupee-rabbit-deluxe.webp"
+    },
+    {
+      "id": "sakura-midnight-stealth",
+      "type": "skin",
+      "baseId": "sakura",
+      "name": {
+        "en": "Sakura",
+        "kr": "사쿠라",
+        "jp": "サクラ"
+      },
+      "variant": "Midnight Stealth",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Underworld Queen",
+      "code": "fire",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander-kun",
+      "image": "sakura-midnight-stealth.webp"
+    },
+    {
+      "id": "sugar-hard-boiled",
+      "type": "skin",
+      "baseId": "sugar",
+      "name": {
+        "en": "Sugar",
+        "kr": "슈가",
+        "jp": "シュガー"
+      },
+      "variant": "Hard-Boiled",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Partner",
+      "image": "sugar-hard-boiled.webp"
+    },
+    {
+      "id": "sugar-wild-backyard",
+      "type": "skin",
+      "baseId": "sugar",
+      "name": {
+        "en": "Sugar",
+        "kr": "슈가",
+        "jp": "シュガー"
+      },
+      "variant": "Wild Backyard",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Cafe Sweety",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Partner",
+      "image": "sugar-wild-backyard.webp"
+    },
+    {
+      "id": "velvet-sensual-rabbit",
+      "type": "skin",
+      "baseId": "velvet",
+      "name": {
+        "en": "Velvet",
+        "kr": "벨벳",
+        "jp": "ベルベット"
+      },
+      "variant": "Sensual Rabbit",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Maid For You",
+      "code": "wind",
+      "burst": "II",
+      "year": 2026,
+      "bust": null,
+      "honorific": "Master",
+      "image": "velvet-sensual-rabbit.webp"
+    },
+    {
+      "id": "viper-toxic-rabbit",
+      "type": "skin",
+      "baseId": "viper",
+      "name": {
+        "en": "Viper",
+        "kr": "바이퍼",
+        "jp": "バイパー"
+      },
+      "variant": "Toxic Rabbit",
+      "series": "Bunny Kiss",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Exotic",
+      "code": "water",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Honey",
+      "image": "viper-toxic-rabbit.webp"
+    },
+    {
+      "id": "viper-shine-of-love",
+      "type": "skin",
+      "baseId": "viper",
+      "name": {
+        "en": "Viper",
+        "kr": "바이퍼",
+        "jp": "バイパー"
+      },
+      "variant": "Shine of Love",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Exotic",
+      "code": "water",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Honey",
+      "image": "viper-shine-of-love.webp"
+    },
+    {
+      "id": "viper-punky-street",
+      "type": "skin",
+      "baseId": "viper",
+      "name": {
+        "en": "Viper",
+        "kr": "바이퍼",
+        "jp": "バイパー"
+      },
+      "variant": "Punky Street",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Exotic",
+      "code": "water",
+      "burst": "II",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Honey",
+      "image": "viper-punky-street.webp"
+    },
+    {
+      "id": "volume-beat-the-gun",
+      "type": "skin",
+      "baseId": "volume",
+      "name": {
+        "en": "Volume",
+        "kr": "볼륨",
+        "jp": "ボリューム"
+      },
+      "variant": "Beat the Gun",
+      "series": "Another Dream",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Prima Donna",
+      "code": "wind",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Manager",
+      "image": "volume-beat-the-gun.webp"
+    },
+    {
+      "id": "yan-sunrise-market",
+      "type": "skin",
+      "baseId": "yan",
+      "name": {
+        "en": "Yan",
+        "kr": "얀",
+        "jp": "ヤン"
+      },
+      "variant": "Sunrise Market",
+      "series": "Summer Business",
+      "rarity": "SSR",
+      "manufacturer": "tetra",
+      "squad": "Talentum",
+      "code": "fire",
+      "burst": "I",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Rookie",
+      "image": "yan-sunrise-market.webp"
+    },
+    {
+      "id": "cinderella-glass-princess",
+      "type": "skin",
+      "baseId": "cinderella",
+      "name": {
+        "en": "Cinderella",
+        "kr": "신데렐라",
+        "jp": "シンデレラ"
+      },
+      "variant": "Glass Princess",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "electric",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Prince",
+      "image": "cinderella-glass-princess.webp"
+    },
+    {
+      "id": "cinderella-beautiful-me",
+      "type": "skin",
+      "baseId": "cinderella",
+      "name": {
+        "en": "Cinderella",
+        "kr": "신데렐라",
+        "jp": "シンデレラ"
+      },
+      "variant": "Beautiful Me",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "electric",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Prince",
+      "image": "cinderella-beautiful-me.webp"
+    },
+    {
+      "id": "crown-naked-king",
+      "type": "skin",
+      "baseId": "crown",
+      "name": {
+        "en": "Crown",
+        "kr": "크라운",
+        "jp": "クラウン"
+      },
+      "variant": "Naked King",
+      "series": "Awakening Fate",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "White Knight",
+      "code": "iron",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Advisor",
+      "image": "crown-naked-king.webp"
+    },
+    {
+      "id": "crown-glorious-flower",
+      "type": "skin",
+      "baseId": "crown",
+      "name": {
+        "en": "Crown",
+        "kr": "크라운",
+        "jp": "クラウン"
+      },
+      "variant": "Glorious Flower",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "White Knight",
+      "code": "iron",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Advisor",
+      "image": "crown-glorious-flower.webp"
+    },
+    {
+      "id": "dorothy-nostalgia",
+      "type": "skin",
+      "baseId": "dorothy",
+      "name": {
+        "en": "Dorothy",
+        "kr": "도로시",
+        "jp": "ドロシー"
+      },
+      "variant": "Nostalgia",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Your grace",
+      "image": "dorothy-nostalgia.webp"
+    },
+    {
+      "id": "dorothy-luna-light",
+      "type": "skin",
+      "baseId": "dorothy",
+      "name": {
+        "en": "Dorothy",
+        "kr": "도로시",
+        "jp": "ドロシー"
+      },
+      "variant": "Luna Light",
+      "series": "Another Dream",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "water",
+      "burst": "I",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Your grace",
+      "image": "dorothy-luna-light.webp"
+    },
+    {
+      "id": "grave-beautiful-you",
+      "type": "skin",
+      "baseId": "grave",
+      "name": {
+        "en": "Grave",
+        "kr": "그레이브",
+        "jp": "グレイブ"
+      },
+      "variant": "Beautiful You",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "fire",
+      "burst": "II",
+      "year": 2024,
+      "bust": null,
+      "honorific": "Superhuman",
+      "image": "grave-beautiful-you.webp"
+    },
+    {
+      "id": "harran-banquet-witch",
+      "type": "skin",
+      "baseId": "harran",
+      "name": {
+        "en": "Harran",
+        "kr": "하란",
+        "jp": "ハラン"
+      },
+      "variant": "Banquet Witch",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Follower",
+      "image": "harran-banquet-witch.webp"
+    },
+    {
+      "id": "isabel-honeymoon-party",
+      "type": "skin",
+      "baseId": "isabel",
+      "name": {
+        "en": "Isabel",
+        "kr": "이사벨",
+        "jp": "イサベル"
+      },
+      "variant": "Honeymoon Party",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Inherit",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Darling",
+      "image": "isabel-honeymoon-party.webp"
+    },
+    {
+      "id": "liberalio-dreaming-lake",
+      "type": "skin",
+      "baseId": "liberalio",
+      "name": {
+        "en": "Liberalio",
+        "kr": "리버렐리오",
+        "jp": "リバーレリオ"
+      },
+      "variant": "Dreaming Lake",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Heretic",
+      "code": "wind",
+      "burst": "III",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Human",
+      "image": "liberalio-dreaming-lake.webp"
+    },
+    {
+      "id": "little-mermaid-abyss-flower",
+      "type": "skin",
+      "baseId": "little-mermaid",
+      "name": {
+        "en": "Little Mermaid",
+        "kr": "리틀 머메이드",
+        "jp": "リトルマーメイド"
+      },
+      "variant": "Abyss Flower",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "wind",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Prince",
+      "image": "little-mermaid-abyss-flower.webp"
+    },
+    {
+      "id": "little-mermaid-beautiful-bubble",
+      "type": "skin",
+      "baseId": "little-mermaid",
+      "name": {
+        "en": "Little Mermaid",
+        "kr": "리틀 머메이드",
+        "jp": "リトルマーメイド"
+      },
+      "variant": "Beautiful Bubble",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Old Tales",
+      "code": "wind",
+      "burst": "I",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Prince",
+      "image": "little-mermaid-beautiful-bubble.webp"
+    },
+    {
+      "id": "modernia-first-affection",
+      "type": "skin",
+      "baseId": "modernia",
+      "name": {
+        "en": "Modernia",
+        "kr": "모더니아",
+        "jp": "モダニア"
+      },
+      "variant": "First Affection",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Heretic",
+      "code": "fire",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "modernia-first-affection.webp"
+    },
+    {
+      "id": "modernia-second-affection",
+      "type": "skin",
+      "baseId": "modernia",
+      "name": {
+        "en": "Modernia",
+        "kr": "모더니아",
+        "jp": "モダニア"
+      },
+      "variant": "Second Affection",
+      "series": "Awakening Fate",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Heretic",
+      "code": "fire",
+      "burst": "III",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "modernia-second-affection.webp"
+    },
+    {
+      "id": "nayuta-wu-wei",
+      "type": "skin",
+      "baseId": "nayuta",
+      "name": {
+        "en": "Nayuta",
+        "kr": "나유타",
+        "jp": "ナユタ"
+      },
+      "variant": "Wu Wei",
+      "series": "Awakening Fate",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Pioneer",
+      "code": "wind",
+      "burst": "II",
+      "year": 2025,
+      "bust": null,
+      "honorific": "Great hero",
+      "image": "nayuta-wu-wei.webp"
+    },
+    {
+      "id": "red-hood-nonsense-red",
+      "type": "skin",
+      "baseId": "red-hood",
+      "name": {
+        "en": "Red Hood",
+        "kr": "레드 후드",
+        "jp": "レッドフード"
+      },
+      "variant": "Nonsense Red",
+      "series": "Sunrise Party",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "iron",
+      "burst": "All",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Handsome",
+      "image": "red-hood-nonsense-red.webp"
+    },
+    {
+      "id": "red-hood-retro-days",
+      "type": "skin",
+      "baseId": "red-hood",
+      "name": {
+        "en": "Red Hood",
+        "kr": "레드 후드",
+        "jp": "レッドフード"
+      },
+      "variant": "Retro Days",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "iron",
+      "burst": "All",
+      "year": 2023,
+      "bust": null,
+      "honorific": "Handsome",
+      "image": "red-hood-retro-days.webp"
+    },
+    {
+      "id": "scarlet-racers-high",
+      "type": "skin",
+      "baseId": "scarlet",
+      "name": {
+        "en": "Scarlet",
+        "kr": "{{hover|홍련|Hongryeon}}",
+        "jp": "{{hover|紅蓮|Guren}}"
+      },
+      "variant": "Racer's High",
+      "series": "Abnormal Wear",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Pioneer",
+      "code": "electric",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "My lord",
+      "image": "scarlet-racers-high.webp"
+    },
+    {
+      "id": "scarlet-black-shadow-longing-flower",
+      "type": "skin",
+      "baseId": "scarlet-black-shadow",
+      "name": {
+        "en": "Scarlet: Black Shadow",
+        "kr": "홍련 : 흑영",
+        "jp": "紅蓮：ブラックシャドウ"
+      },
+      "variant": "Longing Flower",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Goddess",
+      "code": "wind",
+      "burst": "III",
+      "year": 2024,
+      "bust": null,
+      "honorific": "My lord",
+      "image": "scarlet-black-shadow-longing-flower.webp"
+    },
+    {
+      "id": "snow-white-white-knight",
+      "type": "skin",
+      "baseId": "snow-white",
+      "name": {
+        "en": "Snow White",
+        "kr": "스노우 화이트",
+        "jp": "スノーホワイト"
+      },
+      "variant": "White Knight",
+      "series": "Halcyon Days",
+      "rarity": "SSR",
+      "manufacturer": "pilgrim",
+      "squad": "Pioneer",
+      "code": "iron",
+      "burst": "III",
+      "year": 2022,
+      "bust": null,
+      "honorific": "Commander",
+      "image": "snow-white-white-knight.webp"
+    }
+  ]
+}
